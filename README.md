@@ -211,6 +211,27 @@ git clone https://github.com/AlibabaDamo888/today-eli5.git ~/.today/skills/user/
 - **marketingskills** — © 2025 Corey Haines · https://github.com/coreyhaines31/marketingskills · MIT
 - **last30days-skill** — © 2026 Matt Van Horn · https://github.com/mvanhorn/last30days-skill · MIT
 
+- **第三批 · khazix** — © 各上游作者 · KKKKhazix · https://github.com/KKKKhazix/khazix-skills · MIT
+- **第三批 · tech-doc-style** — © 各上游作者 · Fenng · https://github.com/Fenng/Tech-Doc-Style-Chinese · MIT
+- **第三批 · diagram-design** — © 各上游作者 · cathrynlavery · https://github.com/cathrynlavery/diagram-design · MIT
+- **第三批 · prompt-master** — © 各上游作者 · nidhinjs · https://github.com/nidhinjs/prompt-master · MIT
+- **第三批 · chinese-novelist** — © 各上游作者 · PenglongHuang · https://github.com/PenglongHuang/chinese-novelist-skill · MIT
+- **第三批 · youtube-script** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/youtube-agent-skill · MIT
+- **第三批 · deep-research** — © 各上游作者 · Weizhena · https://github.com/Weizhena/Deep-Research-skills · MIT
+- **第三批 · cangjie** — © 各上游作者 · kangarooking · https://github.com/kangarooking/cangjie-skill · MIT
+- **第三批 · deep-paper-note** — © 各上游作者 · 917Dhj · https://github.com/917Dhj/DeepPaperNote · MIT
+- **第三批 · translate-book** — © 各上游作者 · deusyu · https://github.com/deusyu/translate-book · MIT
+- **第三批 · teach** — © 各上游作者 · Matt Pocock · https://github.com/mattpocock/skills · MIT
+- **第三批 · tutor** — © 各上游作者 · bevibing · https://github.com/bevibing/tutor-skills · MIT
+- **第三批 · resume-skills** — © 各上游作者 · Paramchoudhary · https://github.com/Paramchoudhary/ResumeSkills · MIT
+- **第三批 · zhangxuefeng** — © 各上游作者 · alchaincyf (花叔) · https://github.com/alchaincyf/zhangxuefeng-skill · MIT
+- **第三批 · obsidian-notes** — © 各上游作者 · Obsidian · https://github.com/obsidianmd/obsidian-skills · MIT
+- **第三批 · unlazy** — © 各上游作者 · Leonxlnx · https://github.com/Leonxlnx/unlazy · MIT
+- **第三批 · lenny-skills** — © 各上游作者 · RefoundAI · https://github.com/RefoundAI/lenny-skills · MIT
+- **第三批 · book-methods** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第三批 · brainstorming** — © 各上游作者 · obra · https://github.com/obra/superpowers · MIT
+- **第三批 · eli5** — © 各上游作者 · DreambigOu · https://github.com/DreambigOu/ELI5 · MIT
+
 各独立仓库内都有 `LICENSE` 与 `NOTICE.md`（写明改动与版权归属）。
 
 ## 许可证
