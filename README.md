@@ -2,7 +2,7 @@
 
 把 GitHub 上 star 多、口碑好的通用 agent skill（也包括自己按 Muse / 推特清单手搓的），改造成 [Today](https://todayai.cn) 能直接用的本地技能。每一个都单独一个仓库、单独 clone、单独安装；保留原作者署名和上游许可证，只改「外壳」和运行方式。
 
-本仓库只做总览索引，**18 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个。
+本仓库只做总览索引，**38 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个。
 
 每个独立仓库的 README 顶部都有一段**固定字段的 YAML 摘要**（`skill` / `what` / `use_when` / `not_for` / `triggers` / `install` / `commands` / `input` / `output` / `runtime` / `upstream` / `upstream_stars` / `license`），人和 AI 都能直接解析后照做；`SKILL.md` 开头都有「何时用 / 何时不用」速查段。仓库目录结构统一：`README.md`、`SKILL.md`、`LICENSE`、`NOTICE.md`，加上 `scripts/`、`references/` 等。
 
@@ -36,6 +36,31 @@
 | `marketing-copy` | [today-marketing-copy](https://github.com/AlibabaDamo888/today-marketing-copy) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68,881 | MIT | 营销文案手册：6 个子技能（文案、改稿、内容策略、营销心理、点子、邮件） |
 | `last30days` | [today-last30days](https://github.com/AlibabaDamo888/today-last30days) | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,193 | MIT | 近 30 天热点研究：HN + GitHub 免 key 拉数 + WebSearch 补齐 + 聚类 |
 
+### 第三批（20 个，2026-12-28）
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star（2026-12-28） | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `khazix` | [today-khazix](https://github.com/AlibabaDamo888/today-khazix) | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 24,855 | MIT | 写作与稿件体检：khazix-writer + hv-analysis 两个子技能 |
+| `tech-doc-style` | [today-tech-doc-style](https://github.com/AlibabaDamo888/today-tech-doc-style) | [Fenng/Tech-Doc-Style-Chinese](https://github.com/Fenng/Tech-Doc-Style-Chinese) | 1,920 | MIT | 中文技术文档风格 lint：标点、中英混排、禁用词检查脚本 |
+| `diagram-design` | [today-diagram-design](https://github.com/AlibabaDamo888/today-diagram-design) | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 84,379 | MIT | 信息图/示意图设计规范 + 模板 + 自检与 SVG 导出脚本 |
+| `prompt-master` | [today-prompt-master](https://github.com/AlibabaDamo888/today-prompt-master) | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | 17,517 | MIT | 提示词工程指南：结构、角色、示例与迭代 |
+| `chinese-novelist` | [today-chinese-novelist](https://github.com/AlibabaDamo888/today-chinese-novelist) | [PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) | 6,792 | MIT | 中文小说写作流水线：大纲→计划→逐章 + 字数校验脚本 |
+| `youtube-script` | [today-youtube-script](https://github.com/AlibabaDamo888/today-youtube-script) | [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) | 12,118 | MIT | YouTube 视频全流程 11 子技能 + 21 条钩子公式打分脚本 |
+| `deep-research` | [today-deep-research](https://github.com/AlibabaDamo888/today-deep-research) | [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | 2,793 | MIT | 中文深度调研 5 步流水线 + JSON schema 校验 |
+| `cangjie` | [today-cangjie](https://github.com/AlibabaDamo888/today-cangjie) | [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) | 13,984 | MIT | 拆书/长内容蒸馏成 skill 的元技能，带 doctor 自检 |
+| `deep-paper-note` | [today-deep-paper-note](https://github.com/AlibabaDamo888/today-deep-paper-note) | [917Dhj/DeepPaperNote](https://github.com/917Dhj/DeepPaperNote) | 1,616 | MIT | 单篇论文精读 → 证据溯源笔记，可入 Obsidian |
+| `translate-book` | [today-translate-book](https://github.com/AlibabaDamo888/today-translate-book) | [deusyu/translate-book](https://github.com/deusyu/translate-book) | 2,638 | MIT | 整本书翻译流水线：切块→逐块→合书/双语 |
+| `teach` | [today-teach](https://github.com/AlibabaDamo888/today-teach) | [mattpocock/skills](https://github.com/mattpocock/skills) | 358,748 | MIT | 有状态的教学工作区：使命/记录/资源三文件 |
+| `tutor` | [today-tutor](https://github.com/AlibabaDamo888/today-tutor) | [bevibing/tutor-skills](https://github.com/bevibing/tutor-skills) | 1,487 | MIT | 互动测验导师：诊断→复习→重练→进度 |
+| `resume-skills` | [today-resume-skills](https://github.com/AlibabaDamo888/today-resume-skills) | [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) | 3,775 | MIT | 求职工具箱 10 子技能：按 JD 改简历、ATS、求职信、谈薪、offer 对比 |
+| `zhangxuefeng` | [today-zhangxuefeng](https://github.com/AlibabaDamo888/today-zhangxuefeng) | [alchaincyf/zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) | 10,954 | MIT | 张雪峰视角思维顾问：升学/专业/职业选择 |
+| `obsidian-notes` | [today-obsidian-notes](https://github.com/AlibabaDamo888/today-obsidian-notes) | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 60,090 | MIT | Obsidian 笔记三件套：Markdown / Bases / Canvas |
+| `unlazy` | [today-unlazy](https://github.com/AlibabaDamo888/today-unlazy) | [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) | 4,775 | MIT | 完成度纪律：先写验收闸门，凭证据报完成，带自检脚本 |
+| `lenny-skills` | [today-lenny-skills](https://github.com/AlibabaDamo888/today-lenny-skills) | [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills) | 1,661 | MIT | 产品与职场实战方法 14 子技能 |
+| `book-methods` | [today-book-methods](https://github.com/AlibabaDamo888/today-book-methods) | [wondelai/skills](https://github.com/wondelai/skills) | 4,338 | MIT | 十本经典书的可执行方法：战略/谈判/定位/JTBD… |
+| `brainstorming` | [today-brainstorming](https://github.com/AlibabaDamo888/today-brainstorming) | [obra/superpowers](https://github.com/obra/superpowers) | 344,635 | MIT | 动手前的需求澄清：一次只问一个问题再收敛 |
+| `eli5` | [today-eli5](https://github.com/AlibabaDamo888/today-eli5) | [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5) | 2,386 | MIT | 按听众水平讲明白：孩子/外行/同事/领导 |
+
 > Star 数是 2026-12-28 当天在 GitHub 上看到的数字，会随时间变化。
 
 ## 怎么装
@@ -68,6 +93,28 @@ git clone https://github.com/AlibabaDamo888/today-marketing-copy.git       ~/.to
 git clone https://github.com/AlibabaDamo888/today-last30days.git           ~/.today/skills/user/last30days
 ```
 
+# 第三批 20 个
+git clone https://github.com/AlibabaDamo888/today-khazix.git ~/.today/skills/user/khazix
+git clone https://github.com/AlibabaDamo888/today-tech-doc-style.git ~/.today/skills/user/tech-doc-style
+git clone https://github.com/AlibabaDamo888/today-diagram-design.git ~/.today/skills/user/diagram-design
+git clone https://github.com/AlibabaDamo888/today-prompt-master.git ~/.today/skills/user/prompt-master
+git clone https://github.com/AlibabaDamo888/today-chinese-novelist.git ~/.today/skills/user/chinese-novelist
+git clone https://github.com/AlibabaDamo888/today-youtube-script.git ~/.today/skills/user/youtube-script
+git clone https://github.com/AlibabaDamo888/today-deep-research.git ~/.today/skills/user/deep-research
+git clone https://github.com/AlibabaDamo888/today-cangjie.git ~/.today/skills/user/cangjie
+git clone https://github.com/AlibabaDamo888/today-deep-paper-note.git ~/.today/skills/user/deep-paper-note
+git clone https://github.com/AlibabaDamo888/today-translate-book.git ~/.today/skills/user/translate-book
+git clone https://github.com/AlibabaDamo888/today-teach.git ~/.today/skills/user/teach
+git clone https://github.com/AlibabaDamo888/today-tutor.git ~/.today/skills/user/tutor
+git clone https://github.com/AlibabaDamo888/today-resume-skills.git ~/.today/skills/user/resume-skills
+git clone https://github.com/AlibabaDamo888/today-zhangxuefeng.git ~/.today/skills/user/zhangxuefeng
+git clone https://github.com/AlibabaDamo888/today-obsidian-notes.git ~/.today/skills/user/obsidian-notes
+git clone https://github.com/AlibabaDamo888/today-unlazy.git ~/.today/skills/user/unlazy
+git clone https://github.com/AlibabaDamo888/today-lenny-skills.git ~/.today/skills/user/lenny-skills
+git clone https://github.com/AlibabaDamo888/today-book-methods.git ~/.today/skills/user/book-methods
+git clone https://github.com/AlibabaDamo888/today-brainstorming.git ~/.today/skills/user/brainstorming
+git clone https://github.com/AlibabaDamo888/today-eli5.git ~/.today/skills/user/eli5
+
 
 装好后的目录形如：
 
@@ -90,7 +137,27 @@ git clone https://github.com/AlibabaDamo888/today-last30days.git           ~/.to
 ├── hook-extractor/
 ├── darwin-skill/
 ├── marketing-copy/
-└── last30days/
+├── last30days/
+├── khazix/
+├── tech-doc-style/
+├── diagram-design/
+├── prompt-master/
+├── chinese-novelist/
+├── youtube-script/
+├── deep-research/
+├── cangjie/
+├── deep-paper-note/
+├── translate-book/
+├── teach/
+├── tutor/
+├── resume-skills/
+├── zhangxuefeng/
+├── obsidian-notes/
+├── unlazy/
+├── lenny-skills/
+├── book-methods/
+├── brainstorming/
+└── eli5/
 ```
 
 **额外依赖只有两个，按需**：
