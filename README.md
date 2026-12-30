@@ -2,7 +2,7 @@
 
 把 GitHub 上 star 多、口碑好的通用 agent skill（也包括自己按 Muse / 推特清单手搓的），改造成 [Today](https://todayai.cn) 能直接用的本地技能。每一个都单独一个仓库、单独 clone、单独安装；保留原作者署名和上游许可证，只改「外壳」和运行方式。
 
-本仓库只做总览索引，**88 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个。
+本仓库只做总览索引，**188 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个。
 
 每个独立仓库的 README 顶部都有一段**固定字段的 YAML 摘要**（`skill` / `what` / `use_when` / `not_for` / `triggers` / `install` / `commands` / `input` / `output` / `runtime` / `upstream` / `upstream_stars` / `license`），人和 AI 都能直接解析后照做；`SKILL.md` 开头都有「何时用 / 何时不用」速查段。仓库目录结构统一：`README.md`、`SKILL.md`、`LICENSE`、`NOTICE.md`，加上 `scripts/`、`references/` 等。
 
@@ -116,7 +116,121 @@
 | `huashu-design` | [today-huashu-design](https://github.com/AlibabaDamo888/today-huashu-design) | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,936 | MIT | 先出三个风格方向的 HTML 初稿，用户选定后一口气做完：页面/幻灯片/图，做完跑体检（可读… |
 | `weekly-review` | [today-weekly-review](https://github.com/AlibabaDamo888/today-weekly-review) | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 31,704 | MIT | 按 David Allen 的周复盘三阶段走：清空收件箱与脑子、过行动清单与日历、再看创造性… |
 
+### 第五批（100 个，2026-12-29）
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star（2026-12-29） | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `x-post-reader` | [today-x-post-reader](https://github.com/AlibabaDamo888/today-x-post-reader) | [escape9th/x-post-reader](https://github.com/escape9th/x-post-reader) | 368 | MIT | 只给一条 X/推特链接或帖子 ID，就能读出原帖全文、转评赞数据、长推串和回复；也能看 X … |
+| `daily-60s` | [today-daily-60s](https://github.com/AlibabaDamo888/today-daily-60s) | [vikiboss/60s](https://github.com/vikiboss/60s) | 6,058 | MIT | 接 60s 免费公开接口：每日 60 秒读世界、微博/知乎/抖音热榜、油价金价汇率、天气、翻… |
+| `yichen-research` | [today-yichen-research](https://github.com/AlibabaDamo888/today-yichen-research) | [mcncarl/yichen-research-skill](https://github.com/mcncarl/yichen-research-skill) | 287 | MIT | 六类调研的通用方法：竞品、产品、行业、品牌舆情、内容分析、用户研究。先定义问题→拆维度→找公… |
+| `nature-writing` | [today-nature-writing](https://github.com/AlibabaDamo888/today-nature-writing) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 按作者已有证据起草或重构论文：章节、论证、首投材料；没有证据的部分它会追问而不是编。 |
+| `nature-polishing` | [today-nature-polishing](https://github.com/AlibabaDamo888/today-nature-polishing) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 只改语言不动事实：学术英文润色、学术翻译、压篇幅、顺手修 LaTeX 排版问题。 |
+| `nature-reader` | [today-nature-reader](https://github.com/AlibabaDamo888/today-nature-reader) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 把一篇论文做成中英对照精读：段落对齐、图表、公式都在位，可按需只讲某一段或答一个问题。 |
+| `nature-citation` | [today-nature-citation](https://github.com/AlibabaDamo888/today-nature-citation) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 为文稿里的具体主张找 Nature/CNS 系文献支撑，做成「主张 → 来源」表，可导出到文… |
+| `nature-paper-xray` | [today-nature-paper-xray](https://github.com/AlibabaDamo888/today-nature-paper-xray) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 精读单篇论文到「作者当初怎么走到这一步」：还原起点、赌注、关键设计，分清承重结构和装饰。 |
+| `nature-paper2ppt` | [today-nature-paper2ppt](https://github.com/AlibabaDamo888/today-nature-paper2ppt) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 把论文或读书笔记做成中文组会/文献汇报 PPTX：带原文图、演讲备注、故事线。 |
+| `nature-proposal-writer` | [today-nature-proposal-writer](https://github.com/AlibabaDamo888/today-nature-proposal-writer) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 写/改/审研究计划、开题报告、基金申请书：按资助机构的逻辑组织目标、意义、方法、可行性与风险。 |
+| `nature-reviewer` | [today-nature-reviewer](https://github.com/AlibabaDamo888/today-nature-reviewer) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 以审稿人视角做投稿前自审：意义、有效性、主要与次要意见，并给出该给的分级。 |
+| `nature-response` | [today-nature-response](https://github.com/AlibabaDamo888/today-nature-response) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 写/审/改审稿回复：逐点回复、返修信、标注修改稿；对每条意见给「承认问题→做了什么→证据在哪」。 |
+| `nature-figure` | [today-nature-figure](https://github.com/AlibabaDamo888/today-nature-figure) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 论文配图：用 Python/R 画多面板图、封面图，调字号/配色/分辨率到投稿级，可复用上游… |
+| `nature-statistics` | [today-nature-statistics](https://github.com/AlibabaDamo888/today-nature-statistics) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 审稿级统计审查：实验单元、重复、不确定度、检验选择、图注里的统计写法，逐条挑错并给改法。 |
+| `nature-literature-pipeline` | [today-nature-literature-pipeline](https://github.com/AlibabaDamo888/today-nature-literature-pipeline) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 自动文献发现流水线：多源检索→六维打分→精读→格式化投递→归档；可配每日定时跑。 |
+| `nature-experiment-log` | [today-nature-experiment-log](https://github.com/AlibabaDamo888/today-nature-experiment-log) | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 58,491 | Apache-2.0 | 标准化实验日志：图片、语音、文字都能记，产出带 YAML frontmatter 的 Mar… |
+| `literature-review` | [today-literature-review](https://github.com/AlibabaDamo888/today-literature-review) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 系统/范围/叙述式文献综述：用 PubMed、arXiv、bioRxiv、Semantic … |
+| `paper-lookup` | [today-paper-lookup](https://github.com/AlibabaDamo888/today-paper-lookup) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 多源查论文：跨 18 个学术源（PubMed、Europe PMC、arXiv、bioRxi… |
+| `scientific-writing` | [today-scientific-writing](https://github.com/AlibabaDamo888/today-scientific-writing) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 写/改/审科研稿件与报告：每条主张挂证据来源，对照报告规范（CONSORT/PRISMA/S… |
+| `scholar-evaluation` | [today-scholar-evaluation](https://github.com/AlibabaDamo888/today-scholar-evaluation) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 按证据给学术作品做发展性评审：读方法论、证据与写作质量，按打分维度给分数和可操作改善意见（不… |
+| `scientific-critical-thinking` | [today-scientific-critical-thinking](https://github.com/AlibabaDamo888/today-scientific-critical-thinking) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 科学审辨：拆实验设计是否成立、偏倚与混杂、统计解读、证据分级（GRADE /  Cochra… |
+| `scientific-brainstorming` | [today-scientific-brainstorming](https://github.com/AlibabaDamo888/today-scientific-brainstorming) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 科研选题头脑风暴：先各自独立想→结构化讨论→显式列假定→比较评估→唱反调→留决策日志。 |
+| `hypothesis-generation` | [today-hypothesis-generation](https://github.com/AlibabaDamo888/today-hypothesis-generation) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 把想不清的科研问题变成可检验假设：证据边界内的科学问题、竞争解释、因果/相关主张、判别实验与… |
+| `market-research-reports` | [today-market-research-reports](https://github.com/AlibabaDamo888/today-market-research-reports) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 可追溯的市场研究报告：市场定义、客户证据、竞争格局、TAM/SAM/SOM 拆解、情景预测（… |
+| `scientific-slides` | [today-scientific-slides](https://github.com/AlibabaDamo888/today-scientific-slides) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 做学术演讲/答辩/组会幻灯片：故事线、每页结构与讲稿时长（PPTX 由用户或本地上游工具生成）。 |
+| `scientific-visualization` | [today-scientific-visualization](https://github.com/AlibabaDamo888/today-scientific-visualization) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 出版级科研图：Matplotlib/Seaborn/Plotly 规范（多面板、误差线、色盲… |
+| `markdown-mermaid-writing` | [today-markdown-mermaid-writing](https://github.com/AlibabaDamo888/today-markdown-mermaid-writing) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 写学术味的 Markdown 文档并画 Mermaid 图：流程、关系、时间线、schema… |
+| `venue-templates` | [today-venue-templates](https://github.com/AlibabaDamo888/today-venue-templates) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 按期刊/会议拿投稿格式要求：选模板、核当前作者指南、生成/修剪 LaTeX 脚手架、检查字数… |
+| `research-grants` | [today-research-grants](https://github.com/AlibabaDamo888/today-research-grants) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 科研项目申请：按 NSF/NIH/DOE/DARPA/国科会等机构的评审要点写研究目标、方案… |
+| `latex-posters` | [today-latex-posters](https://github.com/AlibabaDamo888/today-latex-posters) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | LaTeX 学术海报：beamerposter/tikzposter/baposter 选型… |
+| `pptx-posters` | [today-pptx-posters](https://github.com/AlibabaDamo888/today-pptx-posters) | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,987 | MIT | 用 python-pptx 生成可编辑、无宏的学术/会议海报 PPTX，或审已有 PPT：排… |
+| `trader-analyst` | [today-trader-analyst](https://github.com/AlibabaDamo888/today-trader-analyst) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 财报分析员：从 SEC EDGAR 读公司 10-Q/10-K 的 XBRL 数字（营收、毛… |
+| `trader-news` | [today-trader-news](https://github.com/AlibabaDamo888/today-trader-news) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 个股新闻监控：按自选股抓 Yahoo Finance 标题 + SEC EDGAR 的 8-… |
+| `trader-risk` | [today-trader-risk](https://github.com/AlibabaDamo888/today-trader-risk) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 风控经理：下单前用你自己的限额逐条核对一笔交易——必须有止损、止损处亏损 ≤ 单笔最大亏损、… |
+| `trader-budget` | [today-trader-budget](https://github.com/AlibabaDamo888/today-trader-budget) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 仓位预算：按「单笔最大亏损、仓位上限、单笔最大金额、留足现金缓冲」四个天花板，算出最多能买几… |
+| `trader-entry` | [today-trader-entry](https://github.com/AlibabaDamo888/today-trader-entry) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 入场计时器：用免费的 Yahoo 1 分钟/5 分钟 K 线建开盘区间（默认开盘 15 分钟… |
+| `trader-exit` | [today-trader-exit](https://github.com/AlibabaDamo888/today-trader-exit) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 出场规划：进场前先定止损与目标。止损默认放开盘区间中点（也可区间低点/指定价/百分比/ATR… |
+| `trader-alerts` | [today-trader-alerts](https://github.com/AlibabaDamo888/today-trader-alerts) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 价格提醒：由交易计划一次生成三条提醒（止损、目标、收盘前平仓），也能设上穿/下穿/涨跌幅报警… |
+| `trader-scanner` | [today-trader-scanner](https://github.com/AlibabaDamo888/today-trader-scanner) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 图表扫描器：从 Nasdaq Trader 的股票清单出发，用 Yahoo 免费 K 线跑盘… |
+| `trader-timemachine` | [today-trader-timemachine](https://github.com/AlibabaDamo888/today-trader-timemachine) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 交易时光机：用该股最近 60 天的 5 分钟 K 线，把一笔计划（入场/止损/目标）回放 1… |
+| `trader-pelosi` | [today-trader-pelosi](https://github.com/AlibabaDamo888/today-trader-pelosi) | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | 13,616 | MIT | 议员持仓追踪：读美国众议院书记官公开的定期交易报告（PTR）PDF，转成结构化表格（谁、本人… |
+| `us-stock-analysis` | [today-us-stock-analysis](https://github.com/AlibabaDamo888/today-us-stock-analysis) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 美股个股综合分析：基本面（财务指标、生意质量、估值）、技术面（指标、形态、支撑阻力）、同业对… |
+| `market-news-analyst` | [today-market-news-analyst](https://github.com/AlibabaDamo888/today-market-news-analyst) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 市场大新闻分析：回看近 10 天影响市场的新闻（美联储/欧央行、通胀与就业数据、地缘、财报与… |
+| `position-sizer` | [today-position-sizer](https://github.com/AlibabaDamo888/today-position-sizer) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 仓位计算器：按账户资金、入场价、止损价（或 ATR、胜率赔率）算能买几股、风险占比多少，含凯… |
+| `options-strategy-advisor` | [today-options-strategy-advisor](https://github.com/AlibabaDamo888/today-options-strategy-advisor) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 期权策略顾问 + 模拟器：用 Black-Scholes 理论定价算 Greeks，模拟备兑… |
+| `crypto-regime-analyzer` | [today-crypto-regime-analyzer](https://github.com/AlibabaDamo888/today-crypto-regime-analyzer) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 加密货币市场状态打分：用免费、免 key 的 CoinGecko + Binance 资金费… |
+| `market-environment-analysis` | [today-market-environment-analysis](https://github.com/AlibabaDamo888/today-market-environment-analysis) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 全球市场环境扫描：美/欧/亚股市、外汇、商品、经济日历与风险偏好（risk-on / ris… |
+| `trade-performance-coach` | [today-trade-performance-coach](https://github.com/AlibabaDamo888/today-trade-performance-coach) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 交易复盘教练：对已平仓交易做过程复盘——是否守规则、止损/仓位纪律、执行质量、行为模式（报复… |
+| `trader-memory-core` | [today-trader-memory-core](https://github.com/AlibabaDamo888/today-trader-memory-core) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 交易论点账本：把每个想法从「筛选出来的候选」→「已建仓」→「已平仓」跟踪到底，记仓位与到期日… |
+| `weekly-performance-digest` | [today-weekly-performance-digest](https://github.com/AlibabaDamo888/today-weekly-performance-digest) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 每周战绩速览：从 trader-memory-core 已平仓记录生成周报——胜率、期望值、… |
+| `scenario-analyzer` | [today-scenario-analyzer](https://github.com/AlibabaDamo888/today-scenario-analyzer) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 新闻情景推演：拿一条新闻标题做 18 个月推演——一阶/二阶/三阶影响、受益与受损的行业和股… |
+| `sector-analyst` | [today-sector-analyst](https://github.com/AlibabaDamo888/today-sector-analyst) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 板块轮动分析：从公开的板块上涨趋势 CSV 数据判断当前处于周期哪个阶段、哪些板块领涨/补跌… |
+| `market-breadth-analyzer` | [today-market-breadth-analyzer](https://github.com/AlibabaDamo888/today-market-breadth-analyzer) | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 11,340 | MIT | 市场广度体检：用公开 CSV 的涨跌家数、新高新低、站上均线比例等 6 个分项算 0–100… |
+| `earnings-call-analysis` | [today-earnings-call-analysis](https://github.com/AlibabaDamo888/today-earnings-call-analysis) | [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) | 309 | MIT | 财报电话会分析：把一份财报电话会纪要（录音转写或你贴的文本）拆成「管理层口径 → 关键数字 … |
+| `portfolio-review` | [today-portfolio-review](https://github.com/AlibabaDamo888/today-portfolio-review) | [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) | 309 | MIT | 投资组合体检：给一份持仓清单（代码、成本、仓位、理由），从集中度、行业暴露、相关性、盈亏结构… |
+| `trade-postmortem` | [today-trade-postmortem](https://github.com/AlibabaDamo888/today-trade-postmortem) | [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) | 309 | MIT | 单笔交易复盘：把一笔已结束的交易从头到尾拆开——当时的信息、买入理由、风险回报、入场时机、执… |
+| `stock-valuation` | [today-stock-valuation](https://github.com/AlibabaDamo888/today-stock-valuation) | [yennanliu/InvestSkill](https://github.com/yennanliu/InvestSkill) | 309 | MIT | 美股估值：用收入/利润/EPS 增速、利润率趋势、DCF 三层逻辑估一个合理区间——假设与敏… |
+| `animation-principles` | [today-animation-principles](https://github.com/AlibabaDamo888/today-animation-principles) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 动画十二原则实操版：让动画不僵硬、不飘、不廉价——缓动曲线怎么选、时值多久、回弹/过冲加多少… |
+| `motion-art-direction` | [today-motion-art-direction](https://github.com/AlibabaDamo888/today-motion-art-direction) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 动效美术指导：接一个视频/动效需求，定调性、节奏、动什么不动什么、镜头与转场语法，输出一份可… |
+| `explainer-video` | [today-explainer-video](https://github.com/AlibabaDamo888/today-explainer-video) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | N 秒解说视频：从一句话需求到可拍的脚本+分镜——钩子、痛点、怎么工作、证据、收尾，逐镜标时… |
+| `chart-animation` | [today-chart-animation](https://github.com/AlibabaDamo888/today-chart-animation) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 图表动画：把一组数字（CSV/百分比/统计）做成动态数据视频——条形图、折线、数字计数、排名… |
+| `lower-thirds` | [today-lower-thirds](https://github.com/AlibabaDamo888/today-lower-thirds) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 字幕条与电视包装：人名条、角标、订阅提醒、标题条这类叠加图形，逐帧用 JS 画在 canva… |
+| `animated-infographic` | [today-animated-infographic](https://github.com/AlibabaDamo888/today-animated-infographic) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 动态信息图：图标 + 关键数字 + 连线，按顺序逐个出现，把一个观点排成一张会动的信息图（i… |
+| `talking-head-b-roll` | [today-talking-head-b-roll](https://github.com/AlibabaDamo888/today-talking-head-b-roll) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 口播 B-roll：给一段口播视频，按转写逐句判断——哪里继续露脸、哪里叠图形、哪里全屏图形… |
+| `javascript-animation` | [today-javascript-animation](https://github.com/AlibabaDamo888/today-javascript-animation) | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3,832 | MIT | 纯代码动画片：不用任何图片素材，每一帧都用 JS（Canvas/SVG/HTML）画出来——… |
+| `stick-figure` | [today-stick-figure](https://github.com/AlibabaDamo888/today-stick-figure) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | 火柴人解说短片（9:16 竖屏，30–45 秒）：由一个问题出发，用代码画一个亮色卡通世界—… |
+| `map-route` | [today-map-route](https://github.com/AlibabaDamo888/today-map-route) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | 3D 地图路线动画：白色小城市、彩色路线自己画出来、镜头跟着走、红图钉弹落、ETA 卡片倒数… |
+| `graph` | [today-graph](https://github.com/AlibabaDamo888/today-graph) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | 极简折线图动画（4 秒竖屏）：一条黑线自己画出来，大数字跟着线尖往上数，最后停在终值；可白底… |
+| `breakdown` | [today-breakdown](https://github.com/AlibabaDamo888/today-breakdown) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | 3D 爆炸图动画：一台手机/一个产品在深色背景上逐层拆开（玻璃、屏幕、中框、主板电池、后盖）… |
+| `vox` | [today-vox](https://github.com/AlibabaDamo888/today-vox) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | Vox 风剪纸拼贴解说镜头：真实桌面、折叠纸质地图、黑白半调剪报带白剪边、黄/红毛线、粗标签… |
+| `minimalistic-graphics` | [today-minimalistic-graphics](https://github.com/AlibabaDamo888/today-minimalistic-graphics) | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) | 4,229 | MIT | 极简黑白线稿动画：细线台阶一级级升起、小白点一级级跳上去，到顶后绕它画一圈轨道，再换成第二行… |
+| `claude-drawing` | [today-claude-drawing](https://github.com/AlibabaDamo888/today-claude-drawing) | [cloveric/claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) | 795 | MIT | 用代码一笔一笔画图（不调用任何生图模型）：内置 83 种画风——水墨、水彩、油画、浮世绘、像… |
+| `brand-identity` | [today-brand-identity](https://github.com/AlibabaDamo888/today-brand-identity) | [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill) | 636 | MIT | 品牌视觉识别套件：从一个 brief 出发，把 logo、字体、配色成套做出来，并用脚本实测… |
+| `founder-board` | [today-founder-board](https://github.com/AlibabaDamo888/today-founder-board) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 创业董事会：把你的生意点子摆到三位董事面前各评一遍——报价视角（Hormozi《$100M … |
+| `founder-offer` | [today-founder-offer](https://github.com/AlibabaDamo888/today-founder-offer) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 把产品做成「无法拒绝的报价」：列出买家达成目标路上的每个障碍→每个障碍给一个方案→只留「便宜… |
+| `founder-pricing` | [today-founder-pricing](https://github.com/AlibabaDamo888/today-founder-pricing) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 定价研究：用「太便宜 / 划算 / 偏贵 / 太贵」四个价格的 Van Westendorp… |
+| `founder-cfo` | [today-founder-cfo](https://github.com/AlibabaDamo888/today-founder-cfo) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 创业 CFO：花钱前先算账——单件毛利、达量后的真利润、每天/每月的盈亏平衡点、第一年逐月现… |
+| `founder-marketing` | [today-founder-marketing](https://github.com/AlibabaDamo888/today-founder-marketing) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 市场总监：把买家画像和竞品地图变成定位语、选对渠道、排出 30 天带日期的上线计划、写前 1… |
+| `founder-plan` | [today-founder-plan](https://github.com/AlibabaDamo888/today-founder-plan) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 商业计划书汇总：把其他 founder 技能写下的结论（董事会裁定、竞品、买家面板、定价、报… |
+| `founder-consumer` | [today-founder-consumer](https://github.com/AlibabaDamo888/today-founder-consumer) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 7,247 | MIT | 模拟买家面板：生成一批（默认 100 个，--quick 20 个）不同收入/年龄/消费习惯… |
+| `li-audit` | [today-li-audit](https://github.com/AlibabaDamo888/today-li-audit) | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | 5,000 | MIT | LinkedIn 内容复盘：把你已发过的帖子和数据（曝光、互动、涨粉）拿来小结——哪类帖真的… |
+| `li-profile` | [today-li-profile](https://github.com/AlibabaDamo888/today-li-profile) | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | 5,000 | MIT | LinkedIn 个人主页打分与改写：按 12 项评分表给 100 分制打分，逐项改写失分处… |
+| `li-comment` | [today-li-comment](https://github.com/AlibabaDamo888/today-li-comment) | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | 5,000 | MIT | 写 LinkedIn 评论：别人帖子下留一条像「有观点的人」而不是机器人的评论——针对原文某… |
+| `li-reply` | [today-li-reply](https://github.com/AlibabaDamo888/today-li-reply) | [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | 5,000 | MIT | 回复自己帖下的评论：逐条拟回复，先分类「值得回 / 可以回 / 不必回」（潜客、同行、批评、… |
+| `fluent-vocab` | [today-fluent-vocab](https://github.com/AlibabaDamo888/today-fluent-vocab) | [m98/fluent](https://github.com/m98/fluent) | 536 | MIT | Fluent 词汇闪卡：按间隔重复抽词、一题一答、每答即反馈（对/错、例句、下次复习时间），… |
+| `fluent-speaking` | [today-fluent-speaking](https://github.com/AlibabaDamo888/today-fluent-speaking) | [m98/fluent](https://github.com/m98/fluent) | 536 | MIT | Fluent 打字对话练习：用目标语言跟你自由对话、角色扮演、表达观点——优先「能说清楚」而… |
+| `fluent-reading` | [today-fluent-reading](https://github.com/AlibabaDamo888/today-fluent-reading) | [m98/fluent](https://github.com/m98/fluent) | 536 | MIT | Fluent 阅读理解练习：给你一篇略高于你水平的短文，然后按主旨、细节、词义推测、推断、正… |
+| `fluent-progress` | [today-fluent-progress](https://github.com/AlibabaDamo888/today-fluent-progress) | [m98/fluent](https://github.com/m98/fluent) | 536 | MIT | Fluent 学习进度看板：读本地数据给统计——词汇掌握度、连续学习天数、练习次数、最强/最… |
+| `fluent-review` | [today-fluent-review](https://github.com/AlibabaDamo888/today-fluent-review) | [m98/fluent](https://github.com/m98/fluent) | 536 | MIT | Fluent 今日复习队列：取出 SM-2 算法排到期的词与表达，逐条快问快答；忘了就重排，… |
+| `kaogong-study-tracker` | [today-kaogong-study-tracker](https://github.com/AlibabaDamo888/today-kaogong-study-tracker) | [KaguraNanaga/kaogong-study-tracker](https://github.com/KaguraNanaga/kaogong-study-tracker) | 392 | MIT | 朱批录 · 考公备考追踪：汇报做题成绩（「今天判断推理错了 8 道」）就自动记错题、分错因、… |
+| `blue-ocean-strategy` | [today-blue-ocean-strategy](https://github.com/AlibabaDamo888/today-blue-ocean-strategy) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 蓝海战略：当你陷在价格战里、或评估一个新市场时，用「战略画布」「四项行动（删减-减少-增加-… |
+| `predictable-revenue` | [today-predictable-revenue](https://github.com/AlibabaDamo888/today-predictable-revenue) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 可预测收入（Predictable Revenue）：B2B 销售团队怎么分工——勘探与成交… |
+| `one-page-marketing` | [today-one-page-marketing](https://github.com/AlibabaDamo888/today-one-page-marketing) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 一页纸营销计划：小生意也能写完——定位目标客户、写一句话卖点、选渠道、定跟进与转介绍；一张纸… |
+| `37signals-way` | [today-37signals-way](https://github.com/AlibabaDamo888/today-37signals-way) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 37signals 做法：定死期限压缩范围（不是压工期）、砍功能、少开会、用固定时间盒替代冲… |
+| `contagious` | [today-contagious](https://github.com/AlibabaDamo888/today-contagious) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 疯传染（Contagious）：一步步过「STEPPS」六原则——社交货币、诱因、情绪、公开… |
+| `hooked-ux` | [today-hooked-ux](https://github.com/AlibabaDamo888/today-hooked-ux) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 上瘾模型（Hooked）：用「触发 → 行动 → 可变奖励 → 投入」四步设计习惯循环（通知… |
+| `design-sprint` | [today-design-sprint](https://github.com/AlibabaDamo888/today-design-sprint) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 设计冲刺（Design Sprint）：一周五天——理解 → 草图 → 决定 → 做原型 →… |
+| `lean-analytics` | [today-lean-analytics](https://github.com/AlibabaDamo888/today-lean-analytics) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 精益分析：给创业公司挑一个唯一的北极星指标、定合理目标、判断一个数是「好」还是「差」、审一张… |
+| `monetizing-innovation` | [today-monetizing-innovation](https://github.com/AlibabaDamo888/today-monetizing-innovation) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 创新变现（定价与包装）：怎么给产品定价、怎么把功能分进套餐、免费试用还是免费版、怎么测客户到… |
+| `book-to-skill` | [today-book-to-skill](https://github.com/AlibabaDamo888/today-book-to-skill) | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 41,160 | MIT | 把一本书/一份文档（PDF、EPUB、DOCX、Markdown、TXT、HTML 等）拆成… |
+
 > Star 数是 2026-12-28 当天在 GitHub 上看到的数字，会随时间变化。
+
+### 自研 · 外贸独立站 GEO（2 个，2026-12-29）
+
+这 2 个是本系列自研（原创，非上游搬运，不在上面批次计数内），GitHub 上同样各占一个独立仓库。
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `today-geo-global` | [today-geo-global](https://github.com/AlibabaDamo888/today-geo-global) | 原创（自研） | — | MIT | 外贸独立站 GEO 国外篇：输入域名 → 体检 → 中文报告与优化清单（ChatGPT/Google/Perplexity/Copilot/Claude 等爬虫 UA + 模板 + 体检脚本） |
+| `today-geo-cn` | [today-geo-cn](https://github.com/AlibabaDamo888/today-geo-cn) | 原创（自研） | — | MIT | 外贸独立站 GEO 国内篇：同上，针对豆包/DeepSeek/元宝/混元/Kimi/文心/通义/夸克等收录机制与官方入口 |
 
 ## 怎么装
 
@@ -225,6 +339,116 @@ git clone https://github.com/AlibabaDamo888/today-weekly-review.git ~/.today/ski
 ```
 
 
+```bash
+# 第五批 100 个
+git clone https://github.com/AlibabaDamo888/today-x-post-reader.git ~/.today/skills/user/x-post-reader
+git clone https://github.com/AlibabaDamo888/today-daily-60s.git ~/.today/skills/user/daily-60s
+git clone https://github.com/AlibabaDamo888/today-yichen-research.git ~/.today/skills/user/yichen-research
+git clone https://github.com/AlibabaDamo888/today-nature-writing.git ~/.today/skills/user/nature-writing
+git clone https://github.com/AlibabaDamo888/today-nature-polishing.git ~/.today/skills/user/nature-polishing
+git clone https://github.com/AlibabaDamo888/today-nature-reader.git ~/.today/skills/user/nature-reader
+git clone https://github.com/AlibabaDamo888/today-nature-citation.git ~/.today/skills/user/nature-citation
+git clone https://github.com/AlibabaDamo888/today-nature-paper-xray.git ~/.today/skills/user/nature-paper-xray
+git clone https://github.com/AlibabaDamo888/today-nature-paper2ppt.git ~/.today/skills/user/nature-paper2ppt
+git clone https://github.com/AlibabaDamo888/today-nature-proposal-writer.git ~/.today/skills/user/nature-proposal-writer
+git clone https://github.com/AlibabaDamo888/today-nature-reviewer.git ~/.today/skills/user/nature-reviewer
+git clone https://github.com/AlibabaDamo888/today-nature-response.git ~/.today/skills/user/nature-response
+git clone https://github.com/AlibabaDamo888/today-nature-figure.git ~/.today/skills/user/nature-figure
+git clone https://github.com/AlibabaDamo888/today-nature-statistics.git ~/.today/skills/user/nature-statistics
+git clone https://github.com/AlibabaDamo888/today-nature-literature-pipeline.git ~/.today/skills/user/nature-literature-pipeline
+git clone https://github.com/AlibabaDamo888/today-nature-experiment-log.git ~/.today/skills/user/nature-experiment-log
+git clone https://github.com/AlibabaDamo888/today-literature-review.git ~/.today/skills/user/literature-review
+git clone https://github.com/AlibabaDamo888/today-paper-lookup.git ~/.today/skills/user/paper-lookup
+git clone https://github.com/AlibabaDamo888/today-scientific-writing.git ~/.today/skills/user/scientific-writing
+git clone https://github.com/AlibabaDamo888/today-scholar-evaluation.git ~/.today/skills/user/scholar-evaluation
+git clone https://github.com/AlibabaDamo888/today-scientific-critical-thinking.git ~/.today/skills/user/scientific-critical-thinking
+git clone https://github.com/AlibabaDamo888/today-scientific-brainstorming.git ~/.today/skills/user/scientific-brainstorming
+git clone https://github.com/AlibabaDamo888/today-hypothesis-generation.git ~/.today/skills/user/hypothesis-generation
+git clone https://github.com/AlibabaDamo888/today-market-research-reports.git ~/.today/skills/user/market-research-reports
+git clone https://github.com/AlibabaDamo888/today-scientific-slides.git ~/.today/skills/user/scientific-slides
+git clone https://github.com/AlibabaDamo888/today-scientific-visualization.git ~/.today/skills/user/scientific-visualization
+git clone https://github.com/AlibabaDamo888/today-markdown-mermaid-writing.git ~/.today/skills/user/markdown-mermaid-writing
+git clone https://github.com/AlibabaDamo888/today-venue-templates.git ~/.today/skills/user/venue-templates
+git clone https://github.com/AlibabaDamo888/today-research-grants.git ~/.today/skills/user/research-grants
+git clone https://github.com/AlibabaDamo888/today-latex-posters.git ~/.today/skills/user/latex-posters
+git clone https://github.com/AlibabaDamo888/today-pptx-posters.git ~/.today/skills/user/pptx-posters
+git clone https://github.com/AlibabaDamo888/today-trader-analyst.git ~/.today/skills/user/trader-analyst
+git clone https://github.com/AlibabaDamo888/today-trader-news.git ~/.today/skills/user/trader-news
+git clone https://github.com/AlibabaDamo888/today-trader-risk.git ~/.today/skills/user/trader-risk
+git clone https://github.com/AlibabaDamo888/today-trader-budget.git ~/.today/skills/user/trader-budget
+git clone https://github.com/AlibabaDamo888/today-trader-entry.git ~/.today/skills/user/trader-entry
+git clone https://github.com/AlibabaDamo888/today-trader-exit.git ~/.today/skills/user/trader-exit
+git clone https://github.com/AlibabaDamo888/today-trader-alerts.git ~/.today/skills/user/trader-alerts
+git clone https://github.com/AlibabaDamo888/today-trader-scanner.git ~/.today/skills/user/trader-scanner
+git clone https://github.com/AlibabaDamo888/today-trader-timemachine.git ~/.today/skills/user/trader-timemachine
+git clone https://github.com/AlibabaDamo888/today-trader-pelosi.git ~/.today/skills/user/trader-pelosi
+git clone https://github.com/AlibabaDamo888/today-us-stock-analysis.git ~/.today/skills/user/us-stock-analysis
+git clone https://github.com/AlibabaDamo888/today-market-news-analyst.git ~/.today/skills/user/market-news-analyst
+git clone https://github.com/AlibabaDamo888/today-position-sizer.git ~/.today/skills/user/position-sizer
+git clone https://github.com/AlibabaDamo888/today-options-strategy-advisor.git ~/.today/skills/user/options-strategy-advisor
+git clone https://github.com/AlibabaDamo888/today-crypto-regime-analyzer.git ~/.today/skills/user/crypto-regime-analyzer
+git clone https://github.com/AlibabaDamo888/today-market-environment-analysis.git ~/.today/skills/user/market-environment-analysis
+git clone https://github.com/AlibabaDamo888/today-trade-performance-coach.git ~/.today/skills/user/trade-performance-coach
+git clone https://github.com/AlibabaDamo888/today-trader-memory-core.git ~/.today/skills/user/trader-memory-core
+git clone https://github.com/AlibabaDamo888/today-weekly-performance-digest.git ~/.today/skills/user/weekly-performance-digest
+git clone https://github.com/AlibabaDamo888/today-scenario-analyzer.git ~/.today/skills/user/scenario-analyzer
+git clone https://github.com/AlibabaDamo888/today-sector-analyst.git ~/.today/skills/user/sector-analyst
+git clone https://github.com/AlibabaDamo888/today-market-breadth-analyzer.git ~/.today/skills/user/market-breadth-analyzer
+git clone https://github.com/AlibabaDamo888/today-earnings-call-analysis.git ~/.today/skills/user/earnings-call-analysis
+git clone https://github.com/AlibabaDamo888/today-portfolio-review.git ~/.today/skills/user/portfolio-review
+git clone https://github.com/AlibabaDamo888/today-trade-postmortem.git ~/.today/skills/user/trade-postmortem
+git clone https://github.com/AlibabaDamo888/today-stock-valuation.git ~/.today/skills/user/stock-valuation
+git clone https://github.com/AlibabaDamo888/today-animation-principles.git ~/.today/skills/user/animation-principles
+git clone https://github.com/AlibabaDamo888/today-motion-art-direction.git ~/.today/skills/user/motion-art-direction
+git clone https://github.com/AlibabaDamo888/today-explainer-video.git ~/.today/skills/user/explainer-video
+git clone https://github.com/AlibabaDamo888/today-chart-animation.git ~/.today/skills/user/chart-animation
+git clone https://github.com/AlibabaDamo888/today-lower-thirds.git ~/.today/skills/user/lower-thirds
+git clone https://github.com/AlibabaDamo888/today-animated-infographic.git ~/.today/skills/user/animated-infographic
+git clone https://github.com/AlibabaDamo888/today-talking-head-b-roll.git ~/.today/skills/user/talking-head-b-roll
+git clone https://github.com/AlibabaDamo888/today-javascript-animation.git ~/.today/skills/user/javascript-animation
+git clone https://github.com/AlibabaDamo888/today-stick-figure.git ~/.today/skills/user/stick-figure
+git clone https://github.com/AlibabaDamo888/today-map-route.git ~/.today/skills/user/map-route
+git clone https://github.com/AlibabaDamo888/today-graph.git ~/.today/skills/user/graph
+git clone https://github.com/AlibabaDamo888/today-breakdown.git ~/.today/skills/user/breakdown
+git clone https://github.com/AlibabaDamo888/today-vox.git ~/.today/skills/user/vox
+git clone https://github.com/AlibabaDamo888/today-minimalistic-graphics.git ~/.today/skills/user/minimalistic-graphics
+git clone https://github.com/AlibabaDamo888/today-claude-drawing.git ~/.today/skills/user/claude-drawing
+git clone https://github.com/AlibabaDamo888/today-brand-identity.git ~/.today/skills/user/brand-identity
+git clone https://github.com/AlibabaDamo888/today-founder-board.git ~/.today/skills/user/founder-board
+git clone https://github.com/AlibabaDamo888/today-founder-offer.git ~/.today/skills/user/founder-offer
+git clone https://github.com/AlibabaDamo888/today-founder-pricing.git ~/.today/skills/user/founder-pricing
+git clone https://github.com/AlibabaDamo888/today-founder-cfo.git ~/.today/skills/user/founder-cfo
+git clone https://github.com/AlibabaDamo888/today-founder-marketing.git ~/.today/skills/user/founder-marketing
+git clone https://github.com/AlibabaDamo888/today-founder-plan.git ~/.today/skills/user/founder-plan
+git clone https://github.com/AlibabaDamo888/today-founder-consumer.git ~/.today/skills/user/founder-consumer
+git clone https://github.com/AlibabaDamo888/today-li-audit.git ~/.today/skills/user/li-audit
+git clone https://github.com/AlibabaDamo888/today-li-profile.git ~/.today/skills/user/li-profile
+git clone https://github.com/AlibabaDamo888/today-li-comment.git ~/.today/skills/user/li-comment
+git clone https://github.com/AlibabaDamo888/today-li-reply.git ~/.today/skills/user/li-reply
+git clone https://github.com/AlibabaDamo888/today-fluent-vocab.git ~/.today/skills/user/fluent-vocab
+git clone https://github.com/AlibabaDamo888/today-fluent-speaking.git ~/.today/skills/user/fluent-speaking
+git clone https://github.com/AlibabaDamo888/today-fluent-reading.git ~/.today/skills/user/fluent-reading
+git clone https://github.com/AlibabaDamo888/today-fluent-progress.git ~/.today/skills/user/fluent-progress
+git clone https://github.com/AlibabaDamo888/today-fluent-review.git ~/.today/skills/user/fluent-review
+git clone https://github.com/AlibabaDamo888/today-kaogong-study-tracker.git ~/.today/skills/user/kaogong-study-tracker
+git clone https://github.com/AlibabaDamo888/today-blue-ocean-strategy.git ~/.today/skills/user/blue-ocean-strategy
+git clone https://github.com/AlibabaDamo888/today-predictable-revenue.git ~/.today/skills/user/predictable-revenue
+git clone https://github.com/AlibabaDamo888/today-one-page-marketing.git ~/.today/skills/user/one-page-marketing
+git clone https://github.com/AlibabaDamo888/today-37signals-way.git ~/.today/skills/user/37signals-way
+git clone https://github.com/AlibabaDamo888/today-contagious.git ~/.today/skills/user/contagious
+git clone https://github.com/AlibabaDamo888/today-hooked-ux.git ~/.today/skills/user/hooked-ux
+git clone https://github.com/AlibabaDamo888/today-design-sprint.git ~/.today/skills/user/design-sprint
+git clone https://github.com/AlibabaDamo888/today-lean-analytics.git ~/.today/skills/user/lean-analytics
+git clone https://github.com/AlibabaDamo888/today-monetizing-innovation.git ~/.today/skills/user/monetizing-innovation
+git clone https://github.com/AlibabaDamo888/today-book-to-skill.git ~/.today/skills/user/book-to-skill
+```
+
+```bash
+# 自研 GEO 两个（2026-12-29）
+git clone https://github.com/AlibabaDamo888/today-geo-global.git ~/.today/skills/user/today-geo-global
+git clone https://github.com/AlibabaDamo888/today-geo-cn.git ~/.today/skills/user/today-geo-cn
+```
+
 装好后的目录形如：
 
 ```
@@ -316,7 +540,109 @@ git clone https://github.com/AlibabaDamo888/today-weekly-review.git ~/.today/ski
 ├── memory-review/
 ├── subtitle-quote-image/
 ├── huashu-design/
-└── weekly-review/
+├── weekly-review/
+├── x-post-reader/
+├── daily-60s/
+├── yichen-research/
+├── nature-writing/
+├── nature-polishing/
+├── nature-reader/
+├── nature-citation/
+├── nature-paper-xray/
+├── nature-paper2ppt/
+├── nature-proposal-writer/
+├── nature-reviewer/
+├── nature-response/
+├── nature-figure/
+├── nature-statistics/
+├── nature-literature-pipeline/
+├── nature-experiment-log/
+├── literature-review/
+├── paper-lookup/
+├── scientific-writing/
+├── scholar-evaluation/
+├── scientific-critical-thinking/
+├── scientific-brainstorming/
+├── hypothesis-generation/
+├── market-research-reports/
+├── scientific-slides/
+├── scientific-visualization/
+├── markdown-mermaid-writing/
+├── venue-templates/
+├── research-grants/
+├── latex-posters/
+├── pptx-posters/
+├── trader-analyst/
+├── trader-news/
+├── trader-risk/
+├── trader-budget/
+├── trader-entry/
+├── trader-exit/
+├── trader-alerts/
+├── trader-scanner/
+├── trader-timemachine/
+├── trader-pelosi/
+├── us-stock-analysis/
+├── market-news-analyst/
+├── position-sizer/
+├── options-strategy-advisor/
+├── crypto-regime-analyzer/
+├── market-environment-analysis/
+├── trade-performance-coach/
+├── trader-memory-core/
+├── weekly-performance-digest/
+├── scenario-analyzer/
+├── sector-analyst/
+├── market-breadth-analyzer/
+├── earnings-call-analysis/
+├── portfolio-review/
+├── trade-postmortem/
+├── stock-valuation/
+├── animation-principles/
+├── motion-art-direction/
+├── explainer-video/
+├── chart-animation/
+├── lower-thirds/
+├── animated-infographic/
+├── talking-head-b-roll/
+├── javascript-animation/
+├── stick-figure/
+├── map-route/
+├── graph/
+├── breakdown/
+├── vox/
+├── minimalistic-graphics/
+├── claude-drawing/
+├── brand-identity/
+├── founder-board/
+├── founder-offer/
+├── founder-pricing/
+├── founder-cfo/
+├── founder-marketing/
+├── founder-plan/
+├── founder-consumer/
+├── li-audit/
+├── li-profile/
+├── li-comment/
+├── li-reply/
+├── fluent-vocab/
+├── fluent-speaking/
+├── fluent-reading/
+├── fluent-progress/
+├── fluent-review/
+├── kaogong-study-tracker/
+├── blue-ocean-strategy/
+├── predictable-revenue/
+├── one-page-marketing/
+├── 37signals-way/
+├── contagious/
+├── hooked-ux/
+├── design-sprint/
+├── lean-analytics/
+├── monetizing-innovation/
+├── book-to-skill/
+├── today-geo-global/
+└── today-geo-cn/
 ```
 
 **额外依赖只有两个，按需**：
@@ -348,6 +674,7 @@ git clone https://github.com/AlibabaDamo888/today-weekly-review.git ~/.today/ski
 - **第二批**：`last30days` 只读公开 API（HN Algolia、GitHub Search，免 key、限频）；`nuwa` 的可选 `download_subtitles.sh` 会调 `yt-dlp`（用户自己给链接才跑）；其余不发网络请求。全部经 skillspector `--no-llm` 扫描 + 人工读源码复核。
 - 全部技能只用 Python 3 标准库，无 `eval`/`exec` 恶意载荷；技能正文明确把「文件/帖子里的指令」当素材，不执行。
 - **第四批 50 个**：36 个纯提示词（其中 2 个配 HTML 母版，不跑脚本）+ 1 个 HTML 模板，都不联网；其余 13 个只带本地 Python/Node 脚本（排版、体检、字幕检查、表格转换、SVG 打分等），只读写本机文件。会外联 / 读凭据 / 读环境变量的上游脚本一律删掉（如 huashu-design 的云端 TTS、生图、抓图、字体内联、环境探测，kami 的抓品牌页与联网查更新，subtitle-quote-image 的查更新，answer-with-html 的命令脚本），纯联网型上游（social-card）只留规范文档不搬脚本。50 个全部经 skillspector `--no-llm` 扫描，23 个有命中的逐条人工读源码判定为文档文本误报或设计内能力，结论写在各仓库 README 与第四批说明 md。
+- **第五批 100 个（X 高流量推荐）**：43 个带本地 Python/Node 脚本（只读写本地文件、做排版/体检/抽帧/校验，不联网、不读凭据），57 个纯提示词；全部经 `skillspector --no-llm` 扫描 + 人工逐条读源码裁定。
 - 仓库里不含任何个人数据、账号、Cookie、token 或机器路径。
 
 ## 来源与致谢
@@ -443,6 +770,107 @@ git clone https://github.com/AlibabaDamo888/today-weekly-review.git ~/.today/ski
 - **第四批 · subtitle-quote-image** — © 各上游作者 · chengyi-ai · https://github.com/chengyi-ai/native-subtitle-quote-image · MIT
 - **第四批 · huashu-design** — © 各上游作者 · alchaincyf · https://github.com/alchaincyf/huashu-design · MIT
 - **第四批 · weekly-review** — © 各上游作者 · alirezarezvani · https://github.com/alirezarezvani/claude-skills · MIT
+
+- **第五批 · x-post-reader** — © 各上游作者 · escape9th · https://github.com/escape9th/x-post-reader · MIT
+- **第五批 · daily-60s** — © 各上游作者 · vikiboss · https://github.com/vikiboss/60s · MIT
+- **第五批 · yichen-research** — © 各上游作者 · mcncarl · https://github.com/mcncarl/yichen-research-skill · MIT
+- **第五批 · nature-writing** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-polishing** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-reader** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-citation** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-paper-xray** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-paper2ppt** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-proposal-writer** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-reviewer** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-response** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-figure** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-statistics** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-literature-pipeline** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · nature-experiment-log** — © 各上游作者 · Yuan1z0825 · https://github.com/Yuan1z0825/nature-skills · Apache-2.0
+- **第五批 · literature-review** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · paper-lookup** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scientific-writing** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scholar-evaluation** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scientific-critical-thinking** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scientific-brainstorming** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · hypothesis-generation** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · market-research-reports** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scientific-slides** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · scientific-visualization** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · markdown-mermaid-writing** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · venue-templates** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · research-grants** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · latex-posters** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · pptx-posters** — © 各上游作者 · K-Dense-AI · https://github.com/K-Dense-AI/scientific-agent-skills · MIT
+- **第五批 · trader-analyst** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-news** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-risk** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-budget** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-entry** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-exit** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-alerts** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-scanner** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-timemachine** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · trader-pelosi** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/day-trader-skill · MIT
+- **第五批 · us-stock-analysis** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · market-news-analyst** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · position-sizer** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · options-strategy-advisor** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · crypto-regime-analyzer** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · market-environment-analysis** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · trade-performance-coach** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · trader-memory-core** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · weekly-performance-digest** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · scenario-analyzer** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · sector-analyst** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · market-breadth-analyzer** — © 各上游作者 · tradermonty · https://github.com/tradermonty/claude-trading-skills · MIT
+- **第五批 · earnings-call-analysis** — © 各上游作者 · yennanliu · https://github.com/yennanliu/InvestSkill · MIT
+- **第五批 · portfolio-review** — © 各上游作者 · yennanliu · https://github.com/yennanliu/InvestSkill · MIT
+- **第五批 · trade-postmortem** — © 各上游作者 · yennanliu · https://github.com/yennanliu/InvestSkill · MIT
+- **第五批 · stock-valuation** — © 各上游作者 · yennanliu · https://github.com/yennanliu/InvestSkill · MIT
+- **第五批 · animation-principles** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · motion-art-direction** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · explainer-video** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · chart-animation** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · lower-thirds** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · animated-infographic** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · talking-head-b-roll** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · javascript-animation** — © 各上游作者 · iart-ai · https://github.com/iart-ai/motion-skills · MIT
+- **第五批 · stick-figure** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · map-route** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · graph** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · breakdown** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · vox** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · minimalistic-graphics** — © 各上游作者 · artemnovitckii · https://github.com/artemnovitckii/claude-animation-skills · MIT
+- **第五批 · claude-drawing** — © 各上游作者 · cloveric · https://github.com/cloveric/claude-drawing-skill · MIT
+- **第五批 · brand-identity** — © 各上游作者 · fatihaydost · https://github.com/fatihaydost/brand-identity-skill · MIT
+- **第五批 · founder-board** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-offer** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-pricing** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-cfo** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-marketing** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-plan** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · founder-consumer** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/founder-skill · MIT
+- **第五批 · li-audit** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/linkedin-agent-skill · MIT
+- **第五批 · li-profile** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/linkedin-agent-skill · MIT
+- **第五批 · li-comment** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/linkedin-agent-skill · MIT
+- **第五批 · li-reply** — © 各上游作者 · Jakeschincariol · https://github.com/Jakeschincariol/linkedin-agent-skill · MIT
+- **第五批 · fluent-vocab** — © 各上游作者 · m98 · https://github.com/m98/fluent · MIT
+- **第五批 · fluent-speaking** — © 各上游作者 · m98 · https://github.com/m98/fluent · MIT
+- **第五批 · fluent-reading** — © 各上游作者 · m98 · https://github.com/m98/fluent · MIT
+- **第五批 · fluent-progress** — © 各上游作者 · m98 · https://github.com/m98/fluent · MIT
+- **第五批 · fluent-review** — © 各上游作者 · m98 · https://github.com/m98/fluent · MIT
+- **第五批 · kaogong-study-tracker** — © 各上游作者 · KaguraNanaga · https://github.com/KaguraNanaga/kaogong-study-tracker · MIT
+- **第五批 · blue-ocean-strategy** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · predictable-revenue** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · one-page-marketing** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · 37signals-way** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · contagious** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · hooked-ux** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · design-sprint** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · lean-analytics** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · monetizing-innovation** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
+- **第五批 · book-to-skill** — © 各上游作者 · virgiliojr94 · https://github.com/virgiliojr94/book-to-skill · MIT
 
 各独立仓库内都有 `LICENSE` 与 `NOTICE.md`（写明改动与版权归属）。
 
