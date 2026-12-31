@@ -2,7 +2,7 @@
 
 把 GitHub 上 star 多、口碑好的通用 agent skill（也包括自己按 Muse / 推特清单手搓的），改造成 [Today](https://todayai.cn) 能直接用的本地技能。每一个都单独一个仓库、单独 clone、单独安装；保留原作者署名和上游许可证，只改「外壳」和运行方式。
 
-本仓库只做总览索引，**188 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个。
+本仓库只做总览索引，**272 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个，第六批 84 个。
 
 每个独立仓库的 README 顶部都有一段**固定字段的 YAML 摘要**（`skill` / `what` / `use_when` / `not_for` / `triggers` / `install` / `commands` / `input` / `output` / `runtime` / `upstream` / `upstream_stars` / `license`），人和 AI 都能直接解析后照做；`SKILL.md` 开头都有「何时用 / 何时不用」速查段。仓库目录结构统一：`README.md`、`SKILL.md`、`LICENSE`、`NOTICE.md`，加上 `scripts/`、`references/` 等。
 
@@ -220,6 +220,95 @@
 | `lean-analytics` | [today-lean-analytics](https://github.com/AlibabaDamo888/today-lean-analytics) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 精益分析：给创业公司挑一个唯一的北极星指标、定合理目标、判断一个数是「好」还是「差」、审一张… |
 | `monetizing-innovation` | [today-monetizing-innovation](https://github.com/AlibabaDamo888/today-monetizing-innovation) | [wondelai/skills](https://github.com/wondelai/skills) | 4,373 | MIT | 创新变现（定价与包装）：怎么给产品定价、怎么把功能分进套餐、免费试用还是免费版、怎么测客户到… |
 | `book-to-skill` | [today-book-to-skill](https://github.com/AlibabaDamo888/today-book-to-skill) | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 41,160 | MIT | 把一本书/一份文档（PDF、EPUB、DOCX、Markdown、TXT、HTML 等）拆成… |
+
+### 第六批（84 个，2026-12-29）
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star（2026-12-29） | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `code-review-and-quality` | [today-code-review-and-quality](https://github.com/AlibabaDamo888/today-code-review-and-quality) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 按五个维度（正确性、可读性、架构、安全、性能）审一遍代码改动，给出合并/打回的结论与具体修改… |
+| `code-simplification` | [today-code-simplification](https://github.com/AlibabaDamo888/today-code-simplification) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 在不改变行为的前提下简化代码：去重复、削嵌套、起好名、删死代码，让代码好读好维护。 |
+| `debugging-and-error-recovery` | [today-debugging-and-error-recovery](https://github.com/AlibabaDamo888/today-debugging-and-error-recovery) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 系统化找根因的调试流程：先止损保现场，再分诊、复现、缩小范围、验证修复，不靠猜。 |
+| `planning-and-task-breakdown` | [today-planning-and-task-breakdown](https://github.com/AlibabaDamo888/today-planning-and-task-breakdown) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 把需求或规格拆成有顺序、有验收标准的小任务，每个任务小到能一口气做完并验证，还标出可并行的部分。 |
+| `spec-driven-development` | [today-spec-driven-development](https://github.com/AlibabaDamo888/today-spec-driven-development) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 动代码之前先写规格：目标、技术栈、边界、成功标准、不做什么，写清了再开工，规格随改动更新。 |
+| `documentation-and-adrs` | [today-documentation-and-adrs](https://github.com/AlibabaDamo888/today-documentation-and-adrs) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 写决策记录（ADR）和随代码走的文档：记录「为什么这么选」，并发现文档已经跟不上代码的地方。 |
+| `security-and-hardening` | [today-security-and-hardening](https://github.com/AlibabaDamo888/today-security-and-hardening) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 写代码时顺手做安全加固：先画信任边界（外部输入、鉴权、数据、密钥），再按 OWASP 清单逐… |
+| `performance-optimization` | [today-performance-optimization](https://github.com/AlibabaDamo888/today-performance-optimization) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 127125 | MIT | 先测再优化：从前端 Core Web Vitals 到后端查询与数据库，按「测量→找瓶颈→改… |
+| `animation-vocabulary` | [today-animation-vocabulary](https://github.com/AlibabaDamo888/today-animation-vocabulary) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 把模糊的描述换成准确的动效术语（「弹出时弹一下」→ Pop in；「iOS 那种橡皮筋滚动」… |
+| `apple-design` | [today-apple-design](https://github.com/AlibabaDamo888/today-apple-design) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 把苹果的界面手感讲成网页能用的规则：跟手、可打断、弹簧、速度衔接、惯性投影、空间一致、材质与… |
+| `choreograph` | [today-choreograph](https://github.com/AlibabaDamo888/today-choreograph) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 多个元素一起动时怎么排：谁先动、重叠多少、谁不动，让一组动画读起来像一个连贯动作。 |
+| `improve-animations` | [today-improve-animations](https://github.com/AlibabaDamo888/today-improve-animations) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 审查并修已有动效：六个入口（review 评审 / audit 全站 / find 找问题 … |
+| `fix-layout-shift` | [today-fix-layout-shift](https://github.com/AlibabaDamo888/today-fix-layout-shift) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 专门治界面乱跳：字体图片数据晚到导致的内容跳动、按钮点了就跑、数字刷新时抖动、标签变长把别的… |
+| `pick-ui-library` | [today-pick-ui-library](https://github.com/AlibabaDamo888/today-pick-ui-library) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 前端小部件选库速查：toast、抽屉、命令面板、OTP 输入、数字动画、图表、虚拟列表、拖拽… |
+| `ui-research` | [today-ui-research](https://github.com/AlibabaDamo888/today-ui-research) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 做之前先调研：挑出把这个交互做得最好的产品/开源组件，测它怎么做（状态、键盘、动效、文案），… |
+| `learn-taste` | [today-learn-taste](https://github.com/AlibabaDamo888/today-learn-taste) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 68902 | MIT | 把你在这次会话里的设计纠正沉淀成规则（带原因）写进 DESIGN.md、项目技能或 lint… |
+| `waza-check` | [today-waza-check](https://github.com/AlibabaDamo888/today-waza-check) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 发布前检查：读 diff / PR，查范围漂移、硬伤、测试与发布门禁，给通过或打回；带脚本（… |
+| `waza-health` | [today-waza-health](https://github.com/AlibabaDamo888/today-waza-health) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 体检 AI 编程环境：agent 配置（CLAUDE.md/AGENTS.md/rules）… |
+| `waza-hunt` | [today-waza-hunt](https://github.com/AlibabaDamo888/today-waza-hunt) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 先证明根因再修：用可复现的检查、探针与日志把「一句话能解释所有症状」的原因找出来。 |
+| `waza-learn` | [today-waza-learn](https://github.com/AlibabaDamo888/today-waza-learn) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 六阶段研究流程：从一堆来源到一个能发表的结果（心智模型、参考手册、文章或笔记）。支撑你的思考… |
+| `waza-read` | [today-waza-read](https://github.com/AlibabaDamo888/today-waza-read) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 把网页或 PDF 抓成干净的 Markdown 或摘要；自带本地抓取脚本（fetch.sh）… |
+| `waza-think` | [today-waza-think](https://github.com/AlibabaDamo888/today-waza-think) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 把粗糙想法变成可批准、可落地的方案：先研究再提案，过一遍简单性闸门，最后给实施交接；批准前不… |
+| `waza-ui` | [today-waza-ui](https://github.com/AlibabaDamo888/today-waza-ui) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 做有明确审美主张的界面：先锁方向再动手，以真实渲染截图为准做视觉打磨，不许一眼 AI 默认风。 |
+| `waza-write` | [today-waza-write](https://github.com/AlibabaDamo888/today-waza-write) | [tw93/Waza](https://github.com/tw93/Waza) | 7777 | MIT | 中英文润色去 AI 味：保留原意与口吻，删表演式修辞，改标点（附标点检查脚本）。 |
+| `short-drama-write` | [today-short-drama-write](https://github.com/AlibabaDamo888/today-short-drama-write) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 6380 | MIT | 写/改/格式化能拍的短剧与漫剧单集剧本：保留作者原文和口吻，按场次与对白格式产出，管去 AI… |
+| `short-drama-storyboard` | [today-short-drama-storyboard](https://github.com/AlibabaDamo888/today-short-drama-storyboard) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 6380 | MIT | 把短剧剧本拆成分镜：切镜有依据、场面调度清楚，每个镜头带首帧/尾帧提示词。也可只草拟单场镜头。 |
+| `short-drama-novel-analyze` | [today-short-drama-novel-analyze](https://github.com/AlibabaDamo888/today-short-drama-novel-analyze) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 6380 | MIT | 拆长篇小说、连载网文或多章原著：章节索引、改编价值评估、情节提取、爽点与人物成长线梳理、给分… |
+| `short-drama-review` | [today-short-drama-review](https://github.com/AlibabaDamo888/today-short-drama-review) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 6380 | MIT | 独立审查短剧产出：原著拆解、大纲、剧本、视觉设定、提示词、分镜、剪辑单与素材成片，做跨场跨镜… |
+| `short-drama-develop` | [today-short-drama-develop](https://github.com/AlibabaDamo888/today-short-drama-develop) | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 6380 | MIT | 把短剧点子、梗概、拆好的原著或多集剧本整理成改编方案：立项简报、导演阐述、核心冲突设定、分集… |
+| `effective-html` | [today-effective-html](https://github.com/AlibabaDamo888/today-effective-html) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 做自包含单文件 HTML 的总入口：报告、讲解页、落地页、演示、小工具都行。先判类型→看对象… |
+| `html-plan` | [today-html-plan](https://github.com/AlibabaDamo888/today-html-plan) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 把现有材料（PRD、笔记、会议记录）做成清晰的 HTML 计划页：保留原文可追溯，理顺层级、… |
+| `one-pager` | [today-one-pager](https://github.com/AlibabaDamo888/today-one-pager) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 做给同事看的一页纸：一个想法早期征求反应，或工作复盘。读者是新手、只有一分钟：图大、字少，但… |
+| `big-pics-little-words` | [today-big-pics-little-words](https://github.com/AlibabaDamo888/today-big-pics-little-words) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 在图大、字少、还不丢关键细节的前提下，用 HTML 把正在聊的事讲清楚。最轻量的图解页面。 |
+| `design-artifact` | [today-design-artifact](https://github.com/AlibabaDamo888/today-design-artifact) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | HTML 产出的设计底子：先给 brief 掂量分量，再定配色、字体搭配、版式、主题与暗色模… |
+| `html-prototype` | [today-html-prototype](https://github.com/AlibabaDamo888/today-html-prototype) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 做能点、能响应式的单文件 HTML 原型/高保真模型：从对话里推设计语言，选定一个可信场景，… |
+| `html-wireframe` | [today-html-wireframe](https://github.com/AlibabaDamo888/today-html-wireframe) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 低保真 HTML 线框：先验证信息层级、内容、导航、任务流与响应式结构，再谈视觉。故意保持粗… |
+| `html-diagram` | [today-html-diagram](https://github.com/AlibabaDamo888/today-html-diagram) | [plannotator/effective-html](https://github.com/plannotator/effective-html) | 4511 | MIT | 用自包含 HTML 画图：选对模型（流程/拓扑/状态/层级/时间线/数量）与渲染方式（内联 … |
+| `positioning-mapper` | [today-positioning-mapper](https://github.com/AlibabaDamo888/today-positioning-mapper) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 用 Dunford 定位画布理清定位：竞品替代方案（含「表格」和「现状」）、独特属性、价值链… |
+| `ad-creative-builder` | [today-ad-creative-builder](https://github.com/AlibabaDamo888/today-ad-creative-builder) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 批量写广告素材：响应式搜索广告（RSA）标题/描述、钩子、卖点角度矩阵，并和落地页信息对齐。 |
+| `offer-claims-registry` | [today-offer-claims-registry](https://github.com/AlibabaDamo888/today-offer-claims-registry) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 销售主张台账：把每条宣传说法、它的证据、必要披露、条款与复审日期记下来，并追踪当前在用的优惠… |
+| `content-quality-auditor` | [today-content-quality-auditor](https://github.com/AlibabaDamo888/today-content-quality-auditor) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 内容质量与 E-E-A-T 审查：按 80 项 CORE-EEAT 清单逐项打分，查证据覆盖… |
+| `brand-language-codifier` | [today-brand-language-codifier](https://github.com/AlibabaDamo888/today-brand-language-codifier) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 把品牌语调写成规范：语域、语气光谱、禁用词表、只取自品牌自己已发内容的示例，再加产品/功能/… |
+| `story-bank-builder` | [today-story-bank-builder](https://github.com/AlibabaDamo888/today-story-bank-builder) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 建一个可复用的故事库：起源、创始人、客户、转变、证明故事，每条挂到主张台账编号和信息屋支柱，… |
+| `message-house-builder` | [today-message-house-builder](https://github.com/AlibabaDamo888/today-message-house-builder) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 从定位画布搭信息屋：一句话定位、标语、三根价值支柱、分人群的证据点（标实测/用户提供/待补）… |
+| `pricing-packaging-planner` | [today-pricing-packaging-planner](https://github.com/AlibabaDamo888/today-pricing-packaging-planner) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 发布定价与打包：档位结构与命名、价值-价格对应、早鸟/发布优惠阶梯（要有真实截止理由）、测试… |
+| `launch-readiness-auditor` | [today-launch-readiness-auditor](https://github.com/AlibabaDamo888/today-launch-readiness-auditor) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 发布就绪审计：一次只跑一个 RAMP 剖面（发布前 / 执行中 / 发布后），按清单判定能不… |
+| `short-video-scripter` | [today-short-video-scripter](https://github.com/AlibabaDamo888/today-short-video-scripter) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 写短视频口播脚本（抖音/视频号/TikTok/Reels/Shorts）：按留存闸门分秒节拍… |
+| `social-calendar-builder` | [today-social-calendar-builder](https://github.com/AlibabaDamo888/today-social-calendar-builder) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 搭持续运营的社交发布日历：支柱配比（招牌/日常/互助）、各渠道固定时段与排队深度、批量制作流… |
+| `voice-dossier-builder` | [today-voice-dossier-builder](https://github.com/AlibabaDamo888/today-voice-dossier-builder) | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3330 | Apache-2.0 | 从创始人/博主自己的内容里提炼说话方式：用约八成提取式访谈，产出分平台语气地图（含小红书/公… |
+| `before-you-build` | [today-before-you-build](https://github.com/AlibabaDamo888/today-before-you-build) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 动手做产品/功能前的风险审查：需求真不真、定位清不清、怎么赚钱、留不留得住、有无信任与合规坑… |
+| `data-storytelling` | [today-data-storytelling](https://github.com/AlibabaDamo888/today-data-storytelling) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 把数据讲成给决策者听的故事：结论先行、图表选型、对比语境、有说服力的结构，适合汇报和数据报告。 |
+| `kpi-dashboard-design` | [today-kpi-dashboard-design](https://github.com/AlibabaDamo888/today-kpi-dashboard-design) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 设计 KPI 看板：选指标（MRR、流失、LTV/CAC 等）、定层级与刷新频率、选图表、设… |
+| `postmortem-writing` | [today-postmortem-writing](https://github.com/AlibabaDamo888/today-postmortem-writing) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 写复盘/事故报告：对事不对人，时间线、根因分析、影响范围、补救动作与负责人期限。 |
+| `prompt-engineering-patterns` | [today-prompt-engineering-patterns](https://github.com/AlibabaDamo888/today-prompt-engineering-patterns) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 提示词工程模式库：结构化提示、少样本、思维链、输出格式约束、模板与评测。附带上游参考文档与脚… |
+| `interaction-design` | [today-interaction-design](https://github.com/AlibabaDamo888/today-interaction-design) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 微交互与动效设计：按钮/开关/加载/空态/错误反馈的过渡与状态，何时用多长、怎么做到无障碍。 |
+| `responsive-design` | [today-responsive-design](https://github.com/AlibabaDamo888/today-responsive-design) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 做响应式布局的现代做法：容器查询、流体字号（clamp）、CSS Grid、移动优先断点与组… |
+| `visual-design-foundations` | [today-visual-design-foundations](https://github.com/AlibabaDamo888/today-visual-design-foundations) | [wshobson/agents](https://github.com/wshobson/agents) | 44205 | MIT | 视觉基础：排版、色彩理论、间距体系、图标原则，帮你建 design token 和风格规范。 |
+| `nda-review` | [today-nda-review](https://github.com/AlibabaDamo888/today-nda-review) | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 10348 | Apache-2.0 | 收进来的 NDA 快速分级：绿（常规可签）/ 黄（要点需律师看）/ 红（有阻断条款），只为省… |
+| `vendor-agreement-review` | [today-vendor-agreement-review](https://github.com/AlibabaDamo888/today-vendor-agreement-review) | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 10348 | Apache-2.0 | 按团队立场手册审供应商合同（MSA、服务协议、专业服务、SOW 等）：标偏差、评估风险、给具… |
+| `saas-msa-review` | [today-saas-msa-review](https://github.com/AlibabaDamo888/today-saas-msa-review) | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 10348 | Apache-2.0 | 专门审 SaaS/订阅协议：自动续约与取消窗口、涨价机制、数据导出与可迁移性、可用性 SLA… |
+| `renewal-tracker` | [today-renewal-tracker](https://github.com/AlibabaDamo888/today-renewal-tracker) | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 10348 | Apache-2.0 | 订阅续约台账：记下合同名、续约日、取消通知截止日（提前几天、自然日还是工作日），查近 90 … |
+| `review-proposals` | [today-review-proposals](https://github.com/AlibabaDamo888/today-review-proposals) | [anthropics/claude-for-legal](https://github.com/anthropics/claude-for-legal) | 10348 | Apache-2.0 | 审 playbook 更新提案：把审合同时发现的新偏差做法逐条过（采纳/改/拒），采纳后再写… |
+| `seo-audit` | [today-seo-audit](https://github.com/AlibabaDamo888/today-seo-audit) | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 37138 | MIT | 整站 SEO 体检：抓取分析，给带评分的优先级报告（技术、内容、结构化数据等）。DataFo… |
+| `seo-geo` | [today-seo-geo](https://github.com/AlibabaDamo888/today-seo-geo) | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 37138 | MIT | 让内容被 AI 搜索（AI Overviews、ChatGPT、Perplexity 等）引… |
+| `seo-cluster` | [today-seo-cluster](https://github.com/AlibabaDamo888/today-seo-cluster) | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 37138 | MIT | 关键词聚类与内容架构：按搜索结果重叠度分簇，设计主从页（hub-and-spoke）和内链布… |
+| `seo-content-brief` | [today-seo-content-brief](https://github.com/AlibabaDamo888/today-seo-content-brief) | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 37138 | MIT | 写 SEO 内容简报：每节字数、关键词放置、H 标签与 meta 规则、要覆盖的问题、内链位… |
+| `blog-orchestrator` | [today-blog-orchestrator](https://github.com/AlibabaDamo888/today-blog-orchestrator) | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3251 | MIT | 博客全流程总控：31 个子技能的路由表（写稿、改写、大纲、审稿、事实核查、schema、图表… |
+| `blog-outline` | [today-blog-outline](https://github.com/AlibabaDamo888/today-blog-outline) | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3251 | MIT | 写博客大纲：H2/H3 层级、每节字数目标、竞品缺口、图表与图片插入位、可选 FAQ、内链区。 |
+| `blog-factcheck` | [today-blog-factcheck](https://github.com/AlibabaDamo888/today-blog-factcheck) | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3251 | MIT | 核查文章里的统计数字和断言：抽 load-bearing 的主张，逐条打开引用来源看这个数是… |
+| `blog-strategy` | [today-blog-strategy](https://github.com/AlibabaDamo888/today-blog-strategy) | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3251 | MIT | 博客内容战略：受众分群、3–5 根内容支柱与主从簇、竞争缺口、被 AI 引用机会地图、可量化… |
+| `blog-style` | [today-blog-style](https://github.com/AlibabaDamo888/today-blog-style) | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3251 | MIT | 从你或客户写的 5–10 篇文章里量出写作习惯（句长、词汇、过渡词、常用说法），生成一份可复… |
+| `backlink-audit` | [today-backlink-audit](https://github.com/AlibabaDamo888/today-backlink-audit) | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4457 | MIT | 外链体检：不用付费工具，默认吃 Google Search Console 的链接报告或你导… |
+| `content-planner` | [today-content-planner](https://github.com/AlibabaDamo888/today-content-planner) | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4457 | MIT | 按 Search Console 数据排有日期的编辑日历：优先「差一点就上首页」的词、内容缺… |
+| `ecommerce-seo` | [today-ecommerce-seo](https://github.com/AlibabaDamo888/today-ecommerce-seo) | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4457 | MIT | 电商站 SEO 体检：分类页/商品页（PLP/PDP）、筛选导航的抓取与重复内容坑、分页、变… |
+| `geo-optimizer` | [today-geo-optimizer](https://github.com/AlibabaDamo888/today-geo-optimizer) | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4457 | MIT | AI 搜索可见度优化：查 ChatGPT/Claude/Perplexity/Gemini/… |
+| `api-designer` | [today-api-designer](https://github.com/AlibabaDamo888/today-api-designer) | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 12829 | MIT | 设计 REST/GraphQL API：资源建模、版本策略、分页、错误规范、幂等与限流，产出… |
+| `architecture-designer` | [today-architecture-designer](https://github.com/AlibabaDamo888/today-architecture-designer) | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 12829 | MIT | 高层系统架构设计：评审现有架构、做技术取舍、设计组件交互与扩展性，产出架构图与 ADR。 |
+| `security-reviewer` | [today-security-reviewer](https://github.com/AlibabaDamo888/today-security-reviewer) | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 12829 | MIT | 安全审查：对代码与配置找漏洞，按严重度出结构化报告（位置、风险、利用方式、修法），涵盖 OW… |
+| `spec-miner` | [today-spec-miner](https://github.com/AlibabaDamo888/today-spec-miner) | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 12829 | MIT | 反向工程：从没有文档的代码库里挖出规格与业务逻辑，画出模块依赖、生成 API 说明、找出隐藏… |
+| `test-master` | [today-test-master](https://github.com/AlibabaDamo888/today-test-master) | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 12829 | MIT | 测试总控：写单元/集成/E2E 测试、设计 mock 策略、看覆盖缺口、写测试计划与缺陷报告。 |
+| `taste-copywriting` | [today-taste-copywriting](https://github.com/AlibabaDamo888/today-taste-copywriting) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134464 | MIT | 写或改网站与界面文案（落地页、按钮、表单、错误提示、导航、仪表盘）：说人话、让人行动、事实精… |
+| `design-taste-frontend` | [today-design-taste-frontend](https://github.com/AlibabaDamo888/today-design-taste-frontend) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134464 | MIT | 做或评有辨识度的网站/落地页/产品页/仪表盘：按 brief 定艺术方向，配合普通语言文案与… |
+| `impeccable` | [today-impeccable](https://github.com/AlibabaDamo888/today-impeccable) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 132013 | Apache-2.0 | 前端设计全套：设计、重设计、评审、审计、打磨、动效，覆盖网站/落地页/仪表盘/组件/设计系统… |
+| `antialgorithm` | [today-antialgorithm](https://github.com/AlibabaDamo888/today-antialgorithm) | [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | 2556 | MIT | 反「安全平均选择」：创作类选择没人指定时，逼自己避开 AI 第一反应的稳妥答案（想法、命名、… |
 
 > Star 数是 2026-12-28 当天在 GitHub 上看到的数字，会随时间变化。
 
@@ -449,6 +538,94 @@ git clone https://github.com/AlibabaDamo888/today-geo-global.git ~/.today/skills
 git clone https://github.com/AlibabaDamo888/today-geo-cn.git ~/.today/skills/user/today-geo-cn
 ```
 
+```bash
+# 第六批 84 个
+git clone https://github.com/AlibabaDamo888/today-code-review-and-quality.git ~/.today/skills/user/code-review-and-quality
+git clone https://github.com/AlibabaDamo888/today-code-simplification.git ~/.today/skills/user/code-simplification
+git clone https://github.com/AlibabaDamo888/today-debugging-and-error-recovery.git ~/.today/skills/user/debugging-and-error-recovery
+git clone https://github.com/AlibabaDamo888/today-planning-and-task-breakdown.git ~/.today/skills/user/planning-and-task-breakdown
+git clone https://github.com/AlibabaDamo888/today-spec-driven-development.git ~/.today/skills/user/spec-driven-development
+git clone https://github.com/AlibabaDamo888/today-documentation-and-adrs.git ~/.today/skills/user/documentation-and-adrs
+git clone https://github.com/AlibabaDamo888/today-security-and-hardening.git ~/.today/skills/user/security-and-hardening
+git clone https://github.com/AlibabaDamo888/today-performance-optimization.git ~/.today/skills/user/performance-optimization
+git clone https://github.com/AlibabaDamo888/today-animation-vocabulary.git ~/.today/skills/user/animation-vocabulary
+git clone https://github.com/AlibabaDamo888/today-apple-design.git ~/.today/skills/user/apple-design
+git clone https://github.com/AlibabaDamo888/today-choreograph.git ~/.today/skills/user/choreograph
+git clone https://github.com/AlibabaDamo888/today-improve-animations.git ~/.today/skills/user/improve-animations
+git clone https://github.com/AlibabaDamo888/today-fix-layout-shift.git ~/.today/skills/user/fix-layout-shift
+git clone https://github.com/AlibabaDamo888/today-pick-ui-library.git ~/.today/skills/user/pick-ui-library
+git clone https://github.com/AlibabaDamo888/today-ui-research.git ~/.today/skills/user/ui-research
+git clone https://github.com/AlibabaDamo888/today-learn-taste.git ~/.today/skills/user/learn-taste
+git clone https://github.com/AlibabaDamo888/today-waza-check.git ~/.today/skills/user/waza-check
+git clone https://github.com/AlibabaDamo888/today-waza-health.git ~/.today/skills/user/waza-health
+git clone https://github.com/AlibabaDamo888/today-waza-hunt.git ~/.today/skills/user/waza-hunt
+git clone https://github.com/AlibabaDamo888/today-waza-learn.git ~/.today/skills/user/waza-learn
+git clone https://github.com/AlibabaDamo888/today-waza-read.git ~/.today/skills/user/waza-read
+git clone https://github.com/AlibabaDamo888/today-waza-think.git ~/.today/skills/user/waza-think
+git clone https://github.com/AlibabaDamo888/today-waza-ui.git ~/.today/skills/user/waza-ui
+git clone https://github.com/AlibabaDamo888/today-waza-write.git ~/.today/skills/user/waza-write
+git clone https://github.com/AlibabaDamo888/today-short-drama-write.git ~/.today/skills/user/short-drama-write
+git clone https://github.com/AlibabaDamo888/today-short-drama-storyboard.git ~/.today/skills/user/short-drama-storyboard
+git clone https://github.com/AlibabaDamo888/today-short-drama-novel-analyze.git ~/.today/skills/user/short-drama-novel-analyze
+git clone https://github.com/AlibabaDamo888/today-short-drama-review.git ~/.today/skills/user/short-drama-review
+git clone https://github.com/AlibabaDamo888/today-short-drama-develop.git ~/.today/skills/user/short-drama-develop
+git clone https://github.com/AlibabaDamo888/today-effective-html.git ~/.today/skills/user/effective-html
+git clone https://github.com/AlibabaDamo888/today-html-plan.git ~/.today/skills/user/html-plan
+git clone https://github.com/AlibabaDamo888/today-one-pager.git ~/.today/skills/user/one-pager
+git clone https://github.com/AlibabaDamo888/today-big-pics-little-words.git ~/.today/skills/user/big-pics-little-words
+git clone https://github.com/AlibabaDamo888/today-design-artifact.git ~/.today/skills/user/design-artifact
+git clone https://github.com/AlibabaDamo888/today-html-prototype.git ~/.today/skills/user/html-prototype
+git clone https://github.com/AlibabaDamo888/today-html-wireframe.git ~/.today/skills/user/html-wireframe
+git clone https://github.com/AlibabaDamo888/today-html-diagram.git ~/.today/skills/user/html-diagram
+git clone https://github.com/AlibabaDamo888/today-positioning-mapper.git ~/.today/skills/user/positioning-mapper
+git clone https://github.com/AlibabaDamo888/today-ad-creative-builder.git ~/.today/skills/user/ad-creative-builder
+git clone https://github.com/AlibabaDamo888/today-offer-claims-registry.git ~/.today/skills/user/offer-claims-registry
+git clone https://github.com/AlibabaDamo888/today-content-quality-auditor.git ~/.today/skills/user/content-quality-auditor
+git clone https://github.com/AlibabaDamo888/today-brand-language-codifier.git ~/.today/skills/user/brand-language-codifier
+git clone https://github.com/AlibabaDamo888/today-story-bank-builder.git ~/.today/skills/user/story-bank-builder
+git clone https://github.com/AlibabaDamo888/today-message-house-builder.git ~/.today/skills/user/message-house-builder
+git clone https://github.com/AlibabaDamo888/today-pricing-packaging-planner.git ~/.today/skills/user/pricing-packaging-planner
+git clone https://github.com/AlibabaDamo888/today-launch-readiness-auditor.git ~/.today/skills/user/launch-readiness-auditor
+git clone https://github.com/AlibabaDamo888/today-short-video-scripter.git ~/.today/skills/user/short-video-scripter
+git clone https://github.com/AlibabaDamo888/today-social-calendar-builder.git ~/.today/skills/user/social-calendar-builder
+git clone https://github.com/AlibabaDamo888/today-voice-dossier-builder.git ~/.today/skills/user/voice-dossier-builder
+git clone https://github.com/AlibabaDamo888/today-before-you-build.git ~/.today/skills/user/before-you-build
+git clone https://github.com/AlibabaDamo888/today-data-storytelling.git ~/.today/skills/user/data-storytelling
+git clone https://github.com/AlibabaDamo888/today-kpi-dashboard-design.git ~/.today/skills/user/kpi-dashboard-design
+git clone https://github.com/AlibabaDamo888/today-postmortem-writing.git ~/.today/skills/user/postmortem-writing
+git clone https://github.com/AlibabaDamo888/today-prompt-engineering-patterns.git ~/.today/skills/user/prompt-engineering-patterns
+git clone https://github.com/AlibabaDamo888/today-interaction-design.git ~/.today/skills/user/interaction-design
+git clone https://github.com/AlibabaDamo888/today-responsive-design.git ~/.today/skills/user/responsive-design
+git clone https://github.com/AlibabaDamo888/today-visual-design-foundations.git ~/.today/skills/user/visual-design-foundations
+git clone https://github.com/AlibabaDamo888/today-nda-review.git ~/.today/skills/user/nda-review
+git clone https://github.com/AlibabaDamo888/today-vendor-agreement-review.git ~/.today/skills/user/vendor-agreement-review
+git clone https://github.com/AlibabaDamo888/today-saas-msa-review.git ~/.today/skills/user/saas-msa-review
+git clone https://github.com/AlibabaDamo888/today-renewal-tracker.git ~/.today/skills/user/renewal-tracker
+git clone https://github.com/AlibabaDamo888/today-review-proposals.git ~/.today/skills/user/review-proposals
+git clone https://github.com/AlibabaDamo888/today-seo-audit.git ~/.today/skills/user/seo-audit
+git clone https://github.com/AlibabaDamo888/today-seo-geo.git ~/.today/skills/user/seo-geo
+git clone https://github.com/AlibabaDamo888/today-seo-cluster.git ~/.today/skills/user/seo-cluster
+git clone https://github.com/AlibabaDamo888/today-seo-content-brief.git ~/.today/skills/user/seo-content-brief
+git clone https://github.com/AlibabaDamo888/today-blog-orchestrator.git ~/.today/skills/user/blog-orchestrator
+git clone https://github.com/AlibabaDamo888/today-blog-outline.git ~/.today/skills/user/blog-outline
+git clone https://github.com/AlibabaDamo888/today-blog-factcheck.git ~/.today/skills/user/blog-factcheck
+git clone https://github.com/AlibabaDamo888/today-blog-strategy.git ~/.today/skills/user/blog-strategy
+git clone https://github.com/AlibabaDamo888/today-blog-style.git ~/.today/skills/user/blog-style
+git clone https://github.com/AlibabaDamo888/today-backlink-audit.git ~/.today/skills/user/backlink-audit
+git clone https://github.com/AlibabaDamo888/today-content-planner.git ~/.today/skills/user/content-planner
+git clone https://github.com/AlibabaDamo888/today-ecommerce-seo.git ~/.today/skills/user/ecommerce-seo
+git clone https://github.com/AlibabaDamo888/today-geo-optimizer.git ~/.today/skills/user/geo-optimizer
+git clone https://github.com/AlibabaDamo888/today-api-designer.git ~/.today/skills/user/api-designer
+git clone https://github.com/AlibabaDamo888/today-architecture-designer.git ~/.today/skills/user/architecture-designer
+git clone https://github.com/AlibabaDamo888/today-security-reviewer.git ~/.today/skills/user/security-reviewer
+git clone https://github.com/AlibabaDamo888/today-spec-miner.git ~/.today/skills/user/spec-miner
+git clone https://github.com/AlibabaDamo888/today-test-master.git ~/.today/skills/user/test-master
+git clone https://github.com/AlibabaDamo888/today-taste-copywriting.git ~/.today/skills/user/taste-copywriting
+git clone https://github.com/AlibabaDamo888/today-design-taste-frontend.git ~/.today/skills/user/design-taste-frontend
+git clone https://github.com/AlibabaDamo888/today-impeccable.git ~/.today/skills/user/impeccable
+git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/skills/user/antialgorithm
+```
+
 装好后的目录形如：
 
 ```
@@ -642,7 +819,91 @@ git clone https://github.com/AlibabaDamo888/today-geo-cn.git ~/.today/skills/use
 ├── monetizing-innovation/
 ├── book-to-skill/
 ├── today-geo-global/
-└── today-geo-cn/
+├── today-geo-cn/
+├── code-review-and-quality/
+├── code-simplification/
+├── debugging-and-error-recovery/
+├── planning-and-task-breakdown/
+├── spec-driven-development/
+├── documentation-and-adrs/
+├── security-and-hardening/
+├── performance-optimization/
+├── animation-vocabulary/
+├── apple-design/
+├── choreograph/
+├── improve-animations/
+├── fix-layout-shift/
+├── pick-ui-library/
+├── ui-research/
+├── learn-taste/
+├── waza-check/
+├── waza-health/
+├── waza-hunt/
+├── waza-learn/
+├── waza-read/
+├── waza-think/
+├── waza-ui/
+├── waza-write/
+├── short-drama-write/
+├── short-drama-storyboard/
+├── short-drama-novel-analyze/
+├── short-drama-review/
+├── short-drama-develop/
+├── effective-html/
+├── html-plan/
+├── one-pager/
+├── big-pics-little-words/
+├── design-artifact/
+├── html-prototype/
+├── html-wireframe/
+├── html-diagram/
+├── positioning-mapper/
+├── ad-creative-builder/
+├── offer-claims-registry/
+├── content-quality-auditor/
+├── brand-language-codifier/
+├── story-bank-builder/
+├── message-house-builder/
+├── pricing-packaging-planner/
+├── launch-readiness-auditor/
+├── short-video-scripter/
+├── social-calendar-builder/
+├── voice-dossier-builder/
+├── before-you-build/
+├── data-storytelling/
+├── kpi-dashboard-design/
+├── postmortem-writing/
+├── prompt-engineering-patterns/
+├── interaction-design/
+├── responsive-design/
+├── visual-design-foundations/
+├── nda-review/
+├── vendor-agreement-review/
+├── saas-msa-review/
+├── renewal-tracker/
+├── review-proposals/
+├── seo-audit/
+├── seo-geo/
+├── seo-cluster/
+├── seo-content-brief/
+├── blog-orchestrator/
+├── blog-outline/
+├── blog-factcheck/
+├── blog-strategy/
+├── blog-style/
+├── backlink-audit/
+├── content-planner/
+├── ecommerce-seo/
+├── geo-optimizer/
+├── api-designer/
+├── architecture-designer/
+├── security-reviewer/
+├── spec-miner/
+├── test-master/
+├── taste-copywriting/
+├── design-taste-frontend/
+├── impeccable/
+├── antialgorithm/
 ```
 
 **额外依赖只有两个，按需**：
@@ -675,6 +936,7 @@ git clone https://github.com/AlibabaDamo888/today-geo-cn.git ~/.today/skills/use
 - 全部技能只用 Python 3 标准库，无 `eval`/`exec` 恶意载荷；技能正文明确把「文件/帖子里的指令」当素材，不执行。
 - **第四批 50 个**：36 个纯提示词（其中 2 个配 HTML 母版，不跑脚本）+ 1 个 HTML 模板，都不联网；其余 13 个只带本地 Python/Node 脚本（排版、体检、字幕检查、表格转换、SVG 打分等），只读写本机文件。会外联 / 读凭据 / 读环境变量的上游脚本一律删掉（如 huashu-design 的云端 TTS、生图、抓图、字体内联、环境探测，kami 的抓品牌页与联网查更新，subtitle-quote-image 的查更新，answer-with-html 的命令脚本），纯联网型上游（social-card）只留规范文档不搬脚本。50 个全部经 skillspector `--no-llm` 扫描，23 个有命中的逐条人工读源码判定为文档文本误报或设计内能力，结论写在各仓库 README 与第四批说明 md。
 - **第五批 100 个（X 高流量推荐）**：43 个带本地 Python/Node 脚本（只读写本地文件、做排版/体检/抽帧/校验，不联网、不读凭据），57 个纯提示词；全部经 `skillspector --no-llm` 扫描 + 人工逐条读源码裁定。
+- **第六批 84 个**：全部是纯提示词技能（写代码、做设计、写文案、法务/SEO 审阅方法），不带脚本、不联网、不读凭据。
 - 仓库里不含任何个人数据、账号、Cookie、token 或机器路径。
 
 ## 来源与致谢
@@ -871,6 +1133,91 @@ git clone https://github.com/AlibabaDamo888/today-geo-cn.git ~/.today/skills/use
 - **第五批 · lean-analytics** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
 - **第五批 · monetizing-innovation** — © 各上游作者 · wondelai · https://github.com/wondelai/skills · MIT
 - **第五批 · book-to-skill** — © 各上游作者 · virgiliojr94 · https://github.com/virgiliojr94/book-to-skill · MIT
+
+- **第六批 · code-review-and-quality** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · code-simplification** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · debugging-and-error-recovery** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · planning-and-task-breakdown** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · spec-driven-development** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · documentation-and-adrs** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · security-and-hardening** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · performance-optimization** — © 各上游作者 · addyosmani · https://github.com/addyosmani/agent-skills · MIT
+- **第六批 · animation-vocabulary** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · apple-design** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · choreograph** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · improve-animations** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · fix-layout-shift** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · pick-ui-library** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · ui-research** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · learn-taste** — © 各上游作者 · emilkowalski · https://github.com/emilkowalski/skills · MIT
+- **第六批 · waza-check** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-health** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-hunt** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-learn** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-read** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-think** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-ui** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · waza-write** — © 各上游作者 · tw93 · https://github.com/tw93/Waza · MIT
+- **第六批 · short-drama-write** — © 各上游作者 · zenstory-ai · https://github.com/zenstory-ai/drama-skills · MIT
+- **第六批 · short-drama-storyboard** — © 各上游作者 · zenstory-ai · https://github.com/zenstory-ai/drama-skills · MIT
+- **第六批 · short-drama-novel-analyze** — © 各上游作者 · zenstory-ai · https://github.com/zenstory-ai/drama-skills · MIT
+- **第六批 · short-drama-review** — © 各上游作者 · zenstory-ai · https://github.com/zenstory-ai/drama-skills · MIT
+- **第六批 · short-drama-develop** — © 各上游作者 · zenstory-ai · https://github.com/zenstory-ai/drama-skills · MIT
+- **第六批 · effective-html** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · html-plan** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · one-pager** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · big-pics-little-words** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · design-artifact** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · html-prototype** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · html-wireframe** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · html-diagram** — © 各上游作者 · plannotator · https://github.com/plannotator/effective-html · MIT
+- **第六批 · positioning-mapper** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · ad-creative-builder** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · offer-claims-registry** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · content-quality-auditor** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · brand-language-codifier** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · story-bank-builder** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · message-house-builder** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · pricing-packaging-planner** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · launch-readiness-auditor** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · short-video-scripter** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · social-calendar-builder** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · voice-dossier-builder** — © 各上游作者 · aaron-he-zhu · https://github.com/aaron-he-zhu/aaron-marketing-skills · Apache-2.0
+- **第六批 · before-you-build** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · data-storytelling** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · kpi-dashboard-design** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · postmortem-writing** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · prompt-engineering-patterns** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · interaction-design** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · responsive-design** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · visual-design-foundations** — © 各上游作者 · wshobson · https://github.com/wshobson/agents · MIT
+- **第六批 · nda-review** — © 各上游作者 · anthropics · https://github.com/anthropics/claude-for-legal · Apache-2.0
+- **第六批 · vendor-agreement-review** — © 各上游作者 · anthropics · https://github.com/anthropics/claude-for-legal · Apache-2.0
+- **第六批 · saas-msa-review** — © 各上游作者 · anthropics · https://github.com/anthropics/claude-for-legal · Apache-2.0
+- **第六批 · renewal-tracker** — © 各上游作者 · anthropics · https://github.com/anthropics/claude-for-legal · Apache-2.0
+- **第六批 · review-proposals** — © 各上游作者 · anthropics · https://github.com/anthropics/claude-for-legal · Apache-2.0
+- **第六批 · seo-audit** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-seo · MIT
+- **第六批 · seo-geo** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-seo · MIT
+- **第六批 · seo-cluster** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-seo · MIT
+- **第六批 · seo-content-brief** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-seo · MIT
+- **第六批 · blog-orchestrator** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-blog · MIT
+- **第六批 · blog-outline** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-blog · MIT
+- **第六批 · blog-factcheck** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-blog · MIT
+- **第六批 · blog-strategy** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-blog · MIT
+- **第六批 · blog-style** — © 各上游作者 · AgriciDaniel · https://github.com/AgriciDaniel/claude-blog · MIT
+- **第六批 · backlink-audit** — © 各上游作者 · nowork-studio · https://github.com/nowork-studio/notfair-plugin · MIT
+- **第六批 · content-planner** — © 各上游作者 · nowork-studio · https://github.com/nowork-studio/notfair-plugin · MIT
+- **第六批 · ecommerce-seo** — © 各上游作者 · nowork-studio · https://github.com/nowork-studio/notfair-plugin · MIT
+- **第六批 · geo-optimizer** — © 各上游作者 · nowork-studio · https://github.com/nowork-studio/notfair-plugin · MIT
+- **第六批 · api-designer** — © 各上游作者 · Jeffallan · https://github.com/Jeffallan/claude-skills · MIT
+- **第六批 · architecture-designer** — © 各上游作者 · Jeffallan · https://github.com/Jeffallan/claude-skills · MIT
+- **第六批 · security-reviewer** — © 各上游作者 · Jeffallan · https://github.com/Jeffallan/claude-skills · MIT
+- **第六批 · spec-miner** — © 各上游作者 · Jeffallan · https://github.com/Jeffallan/claude-skills · MIT
+- **第六批 · test-master** — © 各上游作者 · Jeffallan · https://github.com/Jeffallan/claude-skills · MIT
+- **第六批 · taste-copywriting** — © 各上游作者 · Leonxlnx · https://github.com/Leonxlnx/taste-skill · MIT
+- **第六批 · design-taste-frontend** — © 各上游作者 · Leonxlnx · https://github.com/Leonxlnx/taste-skill · MIT
+- **第六批 · impeccable** — © 各上游作者 · pbakaus · https://github.com/pbakaus/impeccable · Apache-2.0
+- **第六批 · antialgorithm** — © 各上游作者 · mankidev · https://github.com/mankidev/antialgorithm · MIT
 
 各独立仓库内都有 `LICENSE` 与 `NOTICE.md`（写明改动与版权归属）。
 
