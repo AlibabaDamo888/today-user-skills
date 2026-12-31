@@ -278,6 +278,8 @@
 | `design-taste-frontend` | https://github.com/AlibabaDamo888/today-design-taste-frontend | https://github.com/Leonxlnx/taste-skill | 上游 © 各上游作者；改造部分 © today-user-skills contributors | MIT |
 | `impeccable` | https://github.com/AlibabaDamo888/today-impeccable | https://github.com/pbakaus/impeccable | 上游 © 各上游作者；改造部分 © today-user-skills contributors | Apache-2.0 |
 | `antialgorithm` | https://github.com/AlibabaDamo888/today-antialgorithm | https://github.com/mankidev/antialgorithm | 上游 © 各上游作者；改造部分 © today-user-skills contributors | MIT |
+| `zhao-yang-mao` | https://github.com/AlibabaDamo888/today-zhao-yang-mao | https://github.com/gyf2026/zhao-yang-mao | 上游 © 2026 找羊毛 contributors · gyf2026；改造部分 © today-user-skills contributors | MIT |
+| `resource-radar` | https://github.com/AlibabaDamo888/today-resource-radar | https://github.com/ZiChuanLan/Resource-radar | 上游 © 2026 ZiChuanLan；改造部分 © today-user-skills contributors | MIT |
 
 改动摘要、上游 LICENSE 全文与安全声明，都随各自仓库一起走（见各仓库的 `NOTICE.md` 与 `LICENSE`）。
 

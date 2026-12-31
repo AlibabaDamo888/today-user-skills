@@ -2,7 +2,7 @@
 
 把 GitHub 上 star 多、口碑好的通用 agent skill（也包括自己按 Muse / 推特清单手搓的），改造成 [Today](https://todayai.cn) 能直接用的本地技能。每一个都单独一个仓库、单独 clone、单独安装；保留原作者署名和上游许可证，只改「外壳」和运行方式。
 
-本仓库只做总览索引，**272 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个，第六批 84 个。
+本仓库只做总览索引，**274 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个，第六批 84 个，第七批 2 个。
 
 每个独立仓库的 README 顶部都有一段**固定字段的 YAML 摘要**（`skill` / `what` / `use_when` / `not_for` / `triggers` / `install` / `commands` / `input` / `output` / `runtime` / `upstream` / `upstream_stars` / `license`），人和 AI 都能直接解析后照做；`SKILL.md` 开头都有「何时用 / 何时不用」速查段。仓库目录结构统一：`README.md`、`SKILL.md`、`LICENSE`、`NOTICE.md`，加上 `scripts/`、`references/` 等。
 
@@ -309,6 +309,13 @@
 | `design-taste-frontend` | [today-design-taste-frontend](https://github.com/AlibabaDamo888/today-design-taste-frontend) | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 134464 | MIT | 做或评有辨识度的网站/落地页/产品页/仪表盘：按 brief 定艺术方向，配合普通语言文案与… |
 | `impeccable` | [today-impeccable](https://github.com/AlibabaDamo888/today-impeccable) | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 132013 | Apache-2.0 | 前端设计全套：设计、重设计、评审、审计、打磨、动效，覆盖网站/落地页/仪表盘/组件/设计系统… |
 | `antialgorithm` | [today-antialgorithm](https://github.com/AlibabaDamo888/today-antialgorithm) | [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | 2556 | MIT | 反「安全平均选择」：创作类选择没人指定时，逼自己避开 AI 第一反应的稳妥答案（想法、命名、… |
+
+### 第七批（2 个，2026-12-31）
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star（2026-12-31） | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `zhao-yang-mao` | [today-zhao-yang-mao](https://github.com/AlibabaDamo888/today-zhao-yang-mao) | [gyf2026/zhao-yang-mao](https://github.com/gyf2026/zhao-yang-mao) | 119 | MIT | 找羊毛 / 全网比价：查历史低价、券后到手价、免费试用、AI 免费额度、银行立减金；只读不下… |
+| `resource-radar` | [today-resource-radar](https://github.com/AlibabaDamo888/today-resource-radar) | [ZiChuanLan/Resource-radar](https://github.com/ZiChuanLan/Resource-radar) | 6608 | MIT | 资源雷达：自托管福利聚合（116 源、AI 二审、获取方式分级）+ 零依赖 Bot API … |
 
 > Star 数是 2026-12-28 当天在 GitHub 上看到的数字，会随时间变化。
 
@@ -626,6 +633,12 @@ git clone https://github.com/AlibabaDamo888/today-impeccable.git ~/.today/skills
 git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/skills/user/antialgorithm
 ```
 
+```bash
+# 第七批 2 个
+git clone https://github.com/AlibabaDamo888/today-zhao-yang-mao.git ~/.today/skills/user/zhao-yang-mao
+git clone https://github.com/AlibabaDamo888/today-resource-radar.git ~/.today/skills/user/resource-radar
+```
+
 装好后的目录形如：
 
 ```
@@ -904,6 +917,8 @@ git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/ski
 ├── design-taste-frontend/
 ├── impeccable/
 ├── antialgorithm/
+├── zhao-yang-mao/
+├── resource-radar/
 ```
 
 **额外依赖只有两个，按需**：
@@ -937,6 +952,7 @@ git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/ski
 - **第四批 50 个**：36 个纯提示词（其中 2 个配 HTML 母版，不跑脚本）+ 1 个 HTML 模板，都不联网；其余 13 个只带本地 Python/Node 脚本（排版、体检、字幕检查、表格转换、SVG 打分等），只读写本机文件。会外联 / 读凭据 / 读环境变量的上游脚本一律删掉（如 huashu-design 的云端 TTS、生图、抓图、字体内联、环境探测，kami 的抓品牌页与联网查更新，subtitle-quote-image 的查更新，answer-with-html 的命令脚本），纯联网型上游（social-card）只留规范文档不搬脚本。50 个全部经 skillspector `--no-llm` 扫描，23 个有命中的逐条人工读源码判定为文档文本误报或设计内能力，结论写在各仓库 README 与第四批说明 md。
 - **第五批 100 个（X 高流量推荐）**：43 个带本地 Python/Node 脚本（只读写本地文件、做排版/体检/抽帧/校验，不联网、不读凭据），57 个纯提示词；全部经 `skillspector --no-llm` 扫描 + 人工逐条读源码裁定。
 - **第六批 84 个**：全部是纯提示词技能（写代码、做设计、写文案、法务/SEO 审阅方法），不带脚本、不联网、不读凭据。
+- **第七批 2 个**：`zhao-yang-mao` 带 10 个本地 Python 脚本 + 1 个 Windows ps1（只读公开页面与本机 CDP 浏览器，不下单、不填个人信息）；`resource-radar` 带 1 个零依赖 Bot API 客户端（只连自己配的 `RADAR_URL`，无遥测）。全部经 `skillspector --no-llm` 扫描 + 人工读源码，结论写在各仓库 README。
 - 仓库里不含任何个人数据、账号、Cookie、token 或机器路径。
 
 ## 来源与致谢
@@ -1218,6 +1234,9 @@ git clone https://github.com/AlibabaDamo888/today-antialgorithm.git ~/.today/ski
 - **第六批 · design-taste-frontend** — © 各上游作者 · Leonxlnx · https://github.com/Leonxlnx/taste-skill · MIT
 - **第六批 · impeccable** — © 各上游作者 · pbakaus · https://github.com/pbakaus/impeccable · Apache-2.0
 - **第六批 · antialgorithm** — © 各上游作者 · mankidev · https://github.com/mankidev/antialgorithm · MIT
+
+- **第七批 · zhao-yang-mao** — © 2026 找羊毛 contributors · gyf2026 · https://github.com/gyf2026/zhao-yang-mao · MIT
+- **第七批 · resource-radar** — © 2026 ZiChuanLan · https://github.com/ZiChuanLan/Resource-radar · MIT
 
 各独立仓库内都有 `LICENSE` 与 `NOTICE.md`（写明改动与版权归属）。
 
