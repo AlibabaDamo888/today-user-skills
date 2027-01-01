@@ -293,3 +293,4 @@
 - 「Today」改造版与上游作者无关，未获其背书。
 | `svgdiagram` | https://github.com/AlibabaDamo888/today-svgdiagram | https://github.com/tonyzedginidze/svgdiagram | 上游 © 2026 Tony Zedginidze；改造部分 © today-user-skills contributors | AGPL-3.0-only |
 | `magic-scraper` | https://github.com/AlibabaDamo888/today-magic-scraper | https://github.com/Abomination81/magic-scraper | 上游 © Abomination81；改造部分 © today-user-skills contributors | MIT |
+| `moltskin-browser` | https://github.com/AlibabaDamo888/today-moltskin-browser | https://github.com/yushui2022/Moltskin-Browser | 上游 © 2026 Orlando Liu and Moltskin contributors；改造部分 © today-user-skills contributors | MIT |
