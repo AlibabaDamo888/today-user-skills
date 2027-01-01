@@ -2,7 +2,7 @@
 
 把 GitHub 上 star 多、口碑好的通用 agent skill（也包括自己按 Muse / 推特清单手搓的），改造成 [Today](https://todayai.cn) 能直接用的本地技能。每一个都单独一个仓库、单独 clone、单独安装；保留原作者署名和上游许可证，只改「外壳」和运行方式。
 
-本仓库只做总览索引，**274 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个，第六批 84 个，第七批 2 个。
+本仓库只做总览索引，**276 个技能各有一个独立仓库**（不打包、不合仓）：第一批 8 个，第二批 10 个，第三批 20 个，第四批 50 个，第五批 100 个，第六批 84 个，第七批 2 个，第八批 2 个。
 
 每个独立仓库的 README 顶部都有一段**固定字段的 YAML 摘要**（`skill` / `what` / `use_when` / `not_for` / `triggers` / `install` / `commands` / `input` / `output` / `runtime` / `upstream` / `upstream_stars` / `license`），人和 AI 都能直接解析后照做；`SKILL.md` 开头都有「何时用 / 何时不用」速查段。仓库目录结构统一：`README.md`、`SKILL.md`、`LICENSE`、`NOTICE.md`，加上 `scripts/`、`references/` 等。
 
@@ -318,6 +318,13 @@
 | `resource-radar` | [today-resource-radar](https://github.com/AlibabaDamo888/today-resource-radar) | [ZiChuanLan/Resource-radar](https://github.com/ZiChuanLan/Resource-radar) | 6608 | MIT | 资源雷达：自托管福利聚合（116 源、AI 二审、获取方式分级）+ 零依赖 Bot API … |
 
 > Star 数是 2026-12-28 当天在 GitHub 上看到的数字，会随时间变化。
+
+### 第八批（2 个，2027-01-01）
+
+| 技能 | 独立仓库 | 改自 / 来源 | Star（2027-01-01） | 许可证 | 一句话 |
+|---|---|---|---|---|---|
+| `svgdiagram` | [today-svgdiagram](https://github.com/AlibabaDamo888/today-svgdiagram) | [tonyzedginidze/svgdiagram](https://github.com/tonyzedginidze/svgdiagram) | 386 | AGPL-3.0-only | 本地渲染出版级 SVG 图解：1073 套模板，AI 写 JSON 内容，零 API key、零浏览器（生成物归用户） |
+| `magic-scraper` | [today-magic-scraper](https://github.com/AlibabaDamo888/today-magic-scraper) | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) | 658 | MIT | 本地 Python 网页抓取：CSS 选字段、翻页、断点续抓，输出 JSON + CSV |
 
 ### 自研 · 外贸独立站 GEO（2 个，2026-12-29）
 
@@ -639,6 +646,13 @@ git clone https://github.com/AlibabaDamo888/today-zhao-yang-mao.git ~/.today/ski
 git clone https://github.com/AlibabaDamo888/today-resource-radar.git ~/.today/skills/user/resource-radar
 ```
 
+
+```bash
+# 第八批 2 个（来自 @Huahuazo 推文）
+git clone https://github.com/AlibabaDamo888/today-svgdiagram.git ~/.today/skills/user/svgdiagram
+git clone https://github.com/AlibabaDamo888/today-magic-scraper.git ~/.today/skills/user/magic-scraper
+```
+
 装好后的目录形如：
 
 ```
@@ -953,6 +967,7 @@ git clone https://github.com/AlibabaDamo888/today-resource-radar.git ~/.today/sk
 - **第五批 100 个（X 高流量推荐）**：43 个带本地 Python/Node 脚本（只读写本地文件、做排版/体检/抽帧/校验，不联网、不读凭据），57 个纯提示词；全部经 `skillspector --no-llm` 扫描 + 人工逐条读源码裁定。
 - **第六批 84 个**：全部是纯提示词技能（写代码、做设计、写文案、法务/SEO 审阅方法），不带脚本、不联网、不读凭据。
 - **第七批 2 个**：`zhao-yang-mao` 带 10 个本地 Python 脚本 + 1 个 Windows ps1（只读公开页面与本机 CDP 浏览器，不下单、不填个人信息）；`resource-radar` 带 1 个零依赖 Bot API 客户端（只连自己配的 `RADAR_URL`，无遥测）。全部经 `skillspector --no-llm` 扫描 + 人工读源码，结论写在各仓库 README。
+- **第八批 2 个**：`svgdiagram` 运行时从 npm 装 `svgdiagram-ai@0.4.0`（AGPL，本地渲染、装完离线、不联网不传图）；`magic-scraper` 是上游 MIT 的本地 Python 抓取源码，只用于公开页面基础抓取（不登录、不碰验证码、不装反检测/验证码可选依赖），装好后联网只访问用户给的 URL。
 - 仓库里不含任何个人数据、账号、Cookie、token 或机器路径。
 
 ## 来源与致谢
@@ -1237,6 +1252,8 @@ git clone https://github.com/AlibabaDamo888/today-resource-radar.git ~/.today/sk
 
 - **第七批 · zhao-yang-mao** — © 2026 找羊毛 contributors · gyf2026 · https://github.com/gyf2026/zhao-yang-mao · MIT
 - **第七批 · resource-radar** — © 2026 ZiChuanLan · https://github.com/ZiChuanLan/Resource-radar · MIT
+- **第八批 · svgdiagram** — © 2026 Tony Zedginidze · https://github.com/tonyzedginidze/svgdiagram · AGPL-3.0-only（生成物不受限）
+- **第八批 · magic-scraper** — © Abomination81 · https://github.com/Abomination81/magic-scraper · MIT
 
 各独立仓库内都有 `LICENSE` 与 `NOTICE.md`（写明改动与版权归属）。
 
